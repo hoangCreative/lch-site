@@ -837,6 +837,16 @@ p{ text-wrap:pretty; }
   .footer-cols{ grid-template-columns:1fr; }
   .video-slot .play{ width:58px; height:58px; }
 }
+/* Menu dien thoai: hang 1 ten + sang toi + nut chinh, hang 2 cac lien ket (sua tran 375px, 08-12-2026) */
+@media (max-width:560px){
+  .nv-inner{ flex-wrap:wrap; justify-content:flex-start; column-gap:9px; row-gap:2px; padding-top:8px; padding-bottom:8px; }
+  .nv-brand{ margin-right:auto; }
+  .nv-right{ display:contents; }
+  .nv-right > .theme-toggle{ order:1; }
+  .nv-right > .btn{ order:2; }
+  .nv-inner::after{ content:""; order:3; flex-basis:100%; height:0; }
+  .nv-right > a:not(.btn){ order:4; padding:4px 0; }
+}
 
 /* ---------- 12. SO DO SONG (dot dung lai 7 so do AI OS, 2026-07-11) ---------- */
 .dgr{ border:1px solid var(--line); border-radius:var(--r-fig); background:var(--surface); padding:22px; }
