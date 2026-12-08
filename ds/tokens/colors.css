@@ -197,3 +197,30 @@
 
   color-scheme: dark;
 }
+
+
+/* ==========================================================================
+ * Nhịp · LCH bản 2 (08-12-2026, D-20261208-DS-03). Đè lên bảng COTY phía trên.
+ * Bảy màu gốc cộng trắng, không pha, không làm nhạt. Một theme sáng.
+ * ========================================================================== */
+:root, [data-theme="dark"] {
+  --platinum:#F4F4F6; --hoa:#C2410C; --sea-green:#09814A; --charcoal:#2B2622;
+  --lawn-green:#9CEC5B; --wisteria-blue:#8093F1; --olive-wood:#7E6551; --white:#FFFFFF;
+
+  --paper:#F4F4F6; --paper-2:#F4F4F6; --surface:#FFFFFF; --surface-2:#F4F4F6;
+  --ink:#2B2622; --ink-2:#2B2622; --muted:#7E6551; --faint:#7E6551;
+  --line:#2B2622; --line-2:#2B2622; --overlay:rgba(43,38,34,0.5);
+
+  --turq:#C2410C; --turq-bright:#C2410C; --turq-glow:#9CEC5B; --turq-strong:#2B2622;
+  --turq-soft:#FFFFFF; --turq-line:#2B2622; --turq-text:#C2410C; --on-turq:#FFFFFF;
+  --peri:#09814A; --peri-strong:#2B2622; --peri-soft:#FFFFFF; --peri-line:#2B2622; --peri-text:#09814A; --on-peri:#FFFFFF;
+  --terra:#7E6551; --terra-strong:#2B2622; --terra-soft:#FFFFFF; --terra-line:#2B2622; --terra-text:#7E6551; --on-terra:#FFFFFF;
+
+  /* trạng thái luôn kèm chữ; lỗi đỏ là chữ và viền charcoal, không dùng hoa */
+  --success:#09814A; --success-soft:#FFFFFF; --warning:#7E6551; --warning-soft:#FFFFFF;
+  --danger:#2B2622; --danger-soft:#FFFFFF;
+
+  --accent:#C2410C; --accent-hover:#2B2622; --accent-soft:#FFFFFF; --accent-line:#2B2622;
+  --on-accent:#FFFFFF; --text-accent:#C2410C;
+  color-scheme: light;
+}
