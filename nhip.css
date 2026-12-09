@@ -150,3 +150,18 @@
   .nh-guide .nh-deep{ min-height:0; }
   .nh-price .facts .nh-card{ min-height:150px; padding:20px; }
 }
+
+/* Bảy khối cũ đưa về trang chủ, 09-12-2026 */
+.nx-g4{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:12px; }
+.nx-door{ display:flex; flex-direction:column; gap:10px; text-decoration:none; color:var(--charcoal) !important; }
+.nx-door h3{ font-weight:500; font-size:18px; line-height:1.3; }
+.nx-door p{ font-size:15px; }
+.nx-door .go{ margin-top:auto; color:var(--hoa); font-weight:500; font-size:14px; }
+.nx-door:hover .go{ text-decoration:underline; }
+.nx-quote{ font-weight:300; font-size:clamp(28px,3.6vw,46px); line-height:1.18; letter-spacing:-0.035em; }
+.nx-quote em{ color:var(--hoa); }
+.nx-tier .price{ font-weight:200; font-size:clamp(44px,5vw,64px); line-height:1; letter-spacing:-0.04em; }
+.nx-tier .price small{ font-size:15px; letter-spacing:0; font-weight:300; margin-left:4px; }
+.nx-src{ font-size:12px; margin-top:auto; }
+.nx-src a{ color:#FFFFFF; }
+.nx-note{ font-size:13px; color:var(--olive); max-width:62ch; }
