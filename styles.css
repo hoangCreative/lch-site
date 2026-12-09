@@ -939,3 +939,10 @@ p{ text-wrap:pretty; }
   .bar-row .pc{ order:2; }
   .stat-line{ gap:16px; }
 }
+
+/* ---------- Ảnh dọc Sam trên mảng màu, G3 (09-12-2026) ---------- */
+.fig.port{ max-width:300px; margin:22px 0; }
+.fig.port .fig-frame{ background:var(--tint,#DCE8E5); border-radius:14px; padding:18px 18px 0; }
+.fig.port img{ border-radius:10px 10px 0 0; }
+.c-room{ padding:clamp(28px,5vw,64px) 0 0; }
+.blk .fig, .face .fig, .scene .fig{ margin:22px 0; }
