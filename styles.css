@@ -941,8 +941,8 @@ p{ text-wrap:pretty; }
 }
 
 /* ---------- Ảnh dọc Sam trên mảng màu, G3 (09-12-2026) ---------- */
-.fig.port{ max-width:300px; margin:22px 0; }
-.fig.port .fig-frame{ background:var(--tint,#DCE8E5); border-radius:14px; padding:18px 18px 0; }
-.fig.port img{ border-radius:10px 10px 0 0; }
+.fig.port{ max-width:240px; margin:22px 0; }
+.fig.port .fig-frame{ background:var(--tint,#DCE8E5); border-radius:14px; padding:22px 22px 18px; }
+.fig.port img{ filter:drop-shadow(0 12px 10px rgba(43,38,34,.22)); }
 .c-room{ padding:clamp(28px,5vw,64px) 0 0; }
 .blk .fig, .face .fig, .scene .fig{ margin:22px 0; }

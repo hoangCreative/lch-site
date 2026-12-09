@@ -171,14 +171,14 @@
   --suong-lam:#E4E6F5; --la-non:#DCE8E5; --nang:#F0E4E1; --go-soi:#E7D8C3;
   --len-xam:#D8D3CC; --reu-sau:#065832; --muc-lam:#4A5498; --go-dam:#584739;
 }
-.nx-stand{ background:var(--tint,var(--la-non)); border-radius:var(--r-card,24px); display:flex; justify-content:center; align-items:flex-end; padding:clamp(18px,3vw,32px) 18px 0; overflow:hidden; }
-.nx-stand img{ display:block; width:auto; height:clamp(260px,32vw,380px); border-radius:16px 16px 0 0; }
+.nx-stand{ background:var(--tint,var(--la-non)); border-radius:var(--r-card,24px); display:flex; justify-content:center; align-items:flex-end; padding:clamp(20px,3vw,34px) 18px clamp(20px,3vw,30px); overflow:hidden; }
+.nx-stand img{ display:block; width:auto; height:clamp(260px,32vw,380px); filter:drop-shadow(0 16px 14px rgba(43,38,34,.22)); }
 .nx-stand--sm img{ height:clamp(220px,24vw,300px); }
 .nx-n1{ width:100%; height:100%; min-height:220px; object-fit:cover; object-position:30% center; }
 .nh-spec dt{ display:flex; align-items:center; gap:10px; }
-.nx-ico{ width:40px; height:54px; object-fit:cover; object-position:center 12%; border-radius:10px; flex:none; background:var(--len-xam); }
-.nx-t10{ float:right; width:96px; height:128px; object-fit:cover; border-radius:14px; margin:0 0 12px 16px; }
-.nx-bridge-img{ width:clamp(84px,11vw,140px); aspect-ratio:3/4; object-fit:cover; border-radius:16px; }
+.nx-ico{ width:44px; height:58px; object-fit:contain; object-position:center bottom; border-radius:10px; flex:none; background:var(--la-non); padding:4px 2px 0; }
+.nx-t10{ float:right; width:96px; height:128px; object-fit:contain; object-position:center bottom; border-radius:14px; margin:0 0 12px 16px; background:var(--nang); padding:6px 4px 0; }
+.nx-bridge-img{ height:clamp(120px,15vw,176px); width:auto; object-fit:contain; filter:drop-shadow(0 10px 10px rgba(0,0,0,.28)); }
 @media (max-width:640px){
   .nx-bridge{ grid-template-columns:auto minmax(0,1fr) !important; }
   .nx-bridge > span[aria-hidden]{ display:none; }
