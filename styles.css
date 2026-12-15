@@ -4,6 +4,9 @@
    ============================================================ */
 
 /* ---------- 1. TOKEN ---------- */
+/* TÊN MÀU CŨ (15-12-2026): --turq*, --peri, --terra, --paper-2, --ink-2, --line-2, --faint là tên của hệ trước,
+   nay đều trỏ về tám màu DS-03 (hoa, sea, lawn, charcoal, olive, wisteria, platinum, trắng).
+   Còn khoảng 250 chỗ dùng nên giữ để khỏi vỡ trang. Viết mới thì dùng tên DS-03 hoặc lớp nh- trong nhip.css. */
 :root{
   /* Nhịp · LCH bản 2 (D-20261208-DS-03, -04): Hỏa dẫn, Mộc làm mảng, Kim làm nền. Một theme sáng. */
   --font-sans:'Lexend','Be Vietnam Pro',system-ui,-apple-system,sans-serif;

@@ -22,8 +22,7 @@
 <link rel="stylesheet" href="../assets/fonts/fonts.css" />
 <style>
 /* ============================================================================
-   LCH Design System, token con tuy chinh cho app sang loc. Nguon that:
-   10-projects/lch-site/ds/tokens/colors.css va typography.css
+   LCH Design System, token con tuy chinh cho app sang loc. Bộ màu gốc bên dưới được ghi đè bởi khối nhip-ban-2 (DS-03).
    ============================================================================ */
 :root {
   --paper:        #F4F6F6;
@@ -526,8 +525,35 @@ h1 {
   margin-top: 36px;
 }
 </style>
+<style id="nhip-ban-2">
+.nh-ve-nha{ position:relative; display:inline-block; margin:14px 0 0 16px; z-index:50; font-size:14px; color:var(--ink); text-decoration:none; background:#FFFFFF; padding:8px 14px; border-radius:999px; }
+.nh-ve-nha:hover{ background:var(--ink); color:#FFFFFF; }
+[data-theme="dark"] .nh-ve-nha{ background:var(--surface); color:var(--ink); }
+/* Nhịp bản 2 (15-12-2026): đổi bộ màu xanh két cũ sang tám màu DS-03, chữ Lexend. Giữ tên biến để mã bài đo không phải sửa. */
+:root{
+  --paper:#F4F4F6; --paper-2:#E6E6EA; --surface:#FFFFFF; --surface-2:#FFFFFF;
+  --ink:#2B2622; --ink-2:#2B2622; --muted:#7E6551; --faint:#7E6551;
+  --line:#E6E6EA; --line-2:#D3CFCB;
+  --turq:#C2410C; --turq-bright:#C2410C; --turq-glow:#09814A; --turq-strong:#2B2622;
+  --turq-soft:#FBEDE6; --turq-line:#F0C9B6; --turq-text:#C2410C; --on-turq:#FFFFFF;
+  --peri:#09814A; --peri-strong:#076B3D; --peri-soft:#E3F2EA; --peri-line:#BFE0CD; --peri-text:#09814A;
+  --terra:#7E6551; --terra-soft:#EFE9E3; --terra-text:#7E6551;
+  --success:#09814A; --success-soft:#E3F2EA; --warning:#7E6551; --warning-soft:#EFE9E3; --danger:#2B2622; --danger-soft:#E6E6EA;
+  --font-sans:'Lexend','Be Vietnam Pro',system-ui,sans-serif;
+  --weight-semibold:500; --weight-bold:500; --weight-black:500;
+}
+[data-theme="dark"]{
+  --turq:#9CEC5B; --turq-bright:#9CEC5B; --turq-glow:#9CEC5B; --turq-strong:#F4F4F6;
+  --turq-text:#9CEC5B; --on-turq:#2B2622; --turq-soft:rgba(156,236,91,.12); --turq-line:rgba(156,236,91,.35);
+  --peri:#9CEC5B; --peri-text:#9CEC5B; --terra:#C9B8A8; --terra-text:#C9B8A8;
+}
+body{ font-weight:300; }
+h1,h2,h3{ font-weight:500 !important; letter-spacing:-0.03em; }
+button,.btn,[class*="btn"]{ border-radius:999px; }
+</style>
 </head>
 <body>
+<a class="nh-ve-nha" href="../">← Trang chủ</a>
 
 <button class="theme-toggle" id="themeToggle" aria-label="Đổi giao diện sáng tối" title="Chuyển giao diện sáng tối">🌙</button>
 
