@@ -1,0 +1,12 @@
+{
+ "_ghi_chu": "Nguồn sự thật duy nhất cho tên gói, giá, trạng thái. Sửa ở đây rồi chạy: python3 tools/dien-gia.py. Không viết tay giá trong trang.",
+ "_cap_nhat": "2026-12-15",
+ "goi": {
+  "do-guong-quay": {"ten": "Đo guồng quay", "bac": "Mới tò mò", "so": "0", "don_vi": "đồng", "gia_chu": "Miễn phí", "thoi_luong": "16 câu, 6 đến 8 phút", "trang_thai": "mo", "trang": "do-guong-quay/"},
+  "khoa-video": {"ten": "Khoá video Timeless mindset · AI", "bac": "Muốn tự học", "so": "1", "don_vi": "triệu", "gia_chu": "1 triệu", "thoi_luong": "học theo nhịp của bạn", "trang_thai": "nhap", "_cho_duyet": "KIEMTIEN-14, -15, -16: vé 1 triệu, bán trước. Nội dung, ngày mở chưa chốt. Không đẩy lên khi LCH chưa duyệt.", "trang": "https://zalo.me/0906300191"},
+  "bat-nhip": {"ten": "Bắt Nhịp", "bac": "Muốn học có người kèm", "so": "15", "don_vi": "triệu / người", "gia_chu": "15 triệu một người", "thoi_luong": "5 tuần, nhóm tối đa 3 người", "trang_thai": "mo", "trang": "bat-nhip.html"},
+  "cam-nhip": {"ten": "Cầm Nhịp", "bac": "Muốn mình làm cùng", "so": "Từ 45", "don_vi": "triệu", "gia_chu": "từ 45 triệu", "thoi_luong": "90 ngày, 1 kèm 1", "trang_thai": "mo", "trang": "bat-nhip.html#hoc-phi"},
+  "phien-phan-chieu": {"ten": "Phiên Phản Chiếu", "bac": "Đứng trước một quyết định lớn", "so": "30 - 35", "don_vi": "triệu", "gia_chu": "30 đến 35 triệu", "thoi_luong": "một buổi 1-1, 3 đến 4 giờ", "trang_thai": "mo", "trang": "phien-phan-chieu.html"},
+  "co-van": {"ten": "Cố vấn đồng hành", "bac": "Điều hành công ty, cần người đi dài", "so": "15", "don_vi": "triệu / tháng", "gia_chu": "15 triệu một tháng", "thoi_luong": "sáu tháng", "trang_thai": "mo", "_cho_duyet": "Có phải là Hòa Nhịp không: LCH chưa phán.", "trang": "co-van.html"}
+ }
+}
