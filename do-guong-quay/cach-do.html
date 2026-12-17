@@ -118,6 +118,7 @@ body{font-family:var(--sans);background:var(--paper);color:var(--ink);display:fl
 body{ font-weight:300; }
 h1,h2,h3,.bar h1{ font-weight:500 !important; }
 </style>
+<script src="../counts.js" defer></script>
 </head>
 <body>
 
@@ -167,7 +168,7 @@ h1,h2,h3,.bar h1{ font-weight:500 !important; }
   <text class="elbl" data-e="e-dA" x="912" y="286">đủ cả 5 trục</text>
   <text class="elbl" data-e="e-dB" x="900" y="416">T1 đạt · thiếu 1 trục khác</text>
   <text class="elbl" data-e="e-dC" x="912" y="576">T1 chưa đạt</text>
-  <text class="elbl" data-e="e-server" x="380" y="812" text-anchor="middle">đường này không tồn tại trong code</text>
+  <text class="elbl" data-e="e-server" x="380" y="812" text-anchor="middle">không chuyển câu trả lời</text>
   <text class="deadmark" data-e="e-server" x="588" y="820">✕</text>
 
   <g class="node" data-k="q1"><rect x="46" y="170" width="218" height="68"/><text class="t" x="62" y="196">3 câu · nhịp ngày</text><text class="m" x="62" y="215">việc lặp lại, làm khuya, sáng thứ Hai</text><text class="m" x="62" y="230">đo trục T1</text></g>
@@ -189,7 +190,7 @@ h1,h2,h3,.bar h1{ font-weight:500 !important; }
   <g class="node doorC" data-k="doorC"><rect x="966" y="562" width="390" height="104"/><text class="t" x="982" y="590">Cửa C · Chưa phải lúc</text><text class="m" x="982" y="610">ngày còn chỗ thở là điều quý</text><text class="m" x="982" y="626">không bán gì hết, cầm bản đọc về</text><text class="m" x="982" y="642">khi nào guồng siết lại thì mình ở đây</text></g>
 
   <g class="node" data-k="data"><rect x="46" y="756" width="250" height="76"/><text class="t" x="62" y="784">Câu trả lời của bạn</text><text class="m" x="62" y="804">ở lại trong máy bạn, không gửi đi đâu</text><text class="m" x="62" y="820">đo dở thì nhớ chỗ dở, đo xong là xoá</text></g>
-  <g class="node dead" data-k="server"><rect x="610" y="800" width="230" height="76"/><text class="t" x="626" y="828">Máy chủ thu dữ liệu</text><text class="m" x="626" y="848">app này không có thứ đó</text><text class="m" x="626" y="864">không xin email, không cần đăng nhập</text></g>
+  <g class="node dead" data-k="server"><rect x="610" y="800" width="230" height="76"/><text class="t" x="626" y="828">Máy chủ nhận đáp án</text><text class="m" x="626" y="848">không nhận đáp án, điểm số</text><text class="m" x="626" y="864">không xin email, không cần đăng nhập</text></g>
 </svg>
 
 <div class="panel" id="detail">
@@ -222,8 +223,8 @@ const DETAIL = {
   doorA:{t:"Cửa A · Bắt Nhịp",m:"điều kiện: đủ cả 5 trục đạt",b:"Nhóm tối đa 3 người. Bạn xem học phí và tự quyết có nhắn hỏi lịch hay không."},
   doorB:{t:"Cửa B · Buổi 1-1, 3 giờ",m:"điều kiện: T1 đạt, thiếu ít nhất một trục khác",b:"Cùng Hoàng làm 5 bộ hướng dẫn AI cho việc của bạn. Có thể nhắn Zalo để hỏi lịch."},
   doorC:{t:"Cửa C · Chưa phải lúc",m:"điều kiện: T1 chưa đạt",b:"Lời trong app: “Ngày của bạn còn chỗ thở, vậy là quý, đừng mua thứ mình chưa cần.” Cửa này không có nút mua nào, đó là chủ đích: app sàng lọc thật chứ không gom số."},
-  data:{t:"Câu trả lời của bạn",m:"ở lại trong máy bạn",b:"App chạy hoàn toàn trong trình duyệt của bạn: không gửi đi đâu, không xin email, không cần đăng nhập. Đang đo dở mà bị gọi đi thì app nhớ chỗ dở ngay trên máy bạn, quay lại làm tiếp được; đo xong hoặc bấm làm lại là phần nhớ tạm đó được xoá sạch."},
-  server:{t:"Máy chủ thu dữ liệu",m:"không tồn tại",b:"Trong mã nguồn app không có một dòng gọi mạng nào. Nếu bạn biết đọc code, cứ bấm chuột phải xem nguồn mà kiểm. Không rành code cũng kiểm được: mở app lên rồi tắt mạng đi, làm hết 16 câu, app vẫn chạy ngon lành, vậy là tự thấy nó không gửi gì đi đâu."}
+  data:{t:"Câu trả lời của bạn",m:"ở lại trong máy bạn",b:"Bạn trả lời và nhận điểm ngay trong trình duyệt. Không cần email hay đăng nhập. Đang đo dở mà bị gọi đi thì app nhớ chỗ dở ngay trên máy bạn, quay lại làm tiếp được; đo xong hoặc bấm làm lại là phần nhớ tạm đó được xoá sạch."},
+  server:{t:"Bộ đếm lượt",m:"Không nhận câu trả lời",b:"Trang đếm lượt theo từng bước và lượt bấm hỏi từng gói. Máy chủ lưu số tổng theo ngày. Bài đo vẫn chạy khi mất mạng sau khi tải trang."}
 };
 
 const FLOWS = {
@@ -238,7 +239,7 @@ const FLOWS = {
   data:{name:"Câu trả lời đi đâu",
     edges:["e-server"],
     nodes:["data","server"],
-    steps:["App chạy trọn trong trình duyệt của bạn, không có đường mạng ra","Không xin email, không đăng nhập; đo dở thì máy bạn nhớ chỗ dở, đo xong là xoá","Muốn tự kiểm không cần biết code: tắt mạng đi, app vẫn chạy hết 16 câu","Vì app này để bạn nhìn rõ mình, không phải để gom danh sách khách"]}
+    steps:["Trang đếm lượt truy cập, bắt đầu, hoàn tất và bấm hỏi. Câu trả lời và điểm ở lại trên máy bạn.","Không xin email, không đăng nhập; đo dở thì máy bạn nhớ chỗ dở, đo xong là xoá","Muốn tự kiểm không cần biết code: tắt mạng đi, app vẫn chạy hết 16 câu","Vì app này để bạn nhìn rõ mình, không phải để gom danh sách khách"]}
 };
 
 const stage=document.getElementById('stage');

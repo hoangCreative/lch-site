@@ -278,3 +278,40 @@
 .nh-hub .nh-bubble{left:-6%;max-width:150px}
 @media(max-width:980px){.nh-hub .nh-bubble{display:none}}
 @media(max-width:760px){.mentor{grid-template-columns:1fr}.mentor img{max-height:380px;object-fit:cover;object-position:center 22%}}
+
+/* Điện thoại: giữ Sam và hành động chính trong cùng một màn hình */
+@media(max-width:640px){
+ .nh{padding-top:96px}
+ .nh-w{padding-inline:14px}
+ .nh-sec{padding-top:56px}
+ .nh-hub{padding:22px 19px 0;gap:12px;border-radius:20px}
+ .nh-hub .txt{gap:14px}
+ .nh-hub .nh-pill{font-size:12px}
+ .nh-hub h1{font-size:clamp(31px,8.8vw,41px);line-height:1.08}
+ .nh-hub .lead{font-size:16px;line-height:1.47}
+ .nh-hub .nh-note{font-size:13px;line-height:1.4;text-align:center}
+ .nh-hub .nh-row{gap:7px}
+ .nh-hub .nh-btn{padding:10px 12px;gap:5px;font-size:13px;min-height:46px}
+ .nh-hub .sam img{width:auto;height:clamp(162px,29svh,270px)}
+ .nh-hub .sam{min-height:0}
+ .nh-hero--top{padding:32px 16px 260px;min-height:560px;gap:14px}
+ .nh-hero--top .bg img{height:260px}
+ .nh-hero--top .nh-btn{font-size:13px;padding:10px 14px}
+ .nh-head-c{margin-bottom:22px}
+ .nh-step .pic{height:158px}
+ .nh-step .pic img{height:146px}
+ .nh-rung .bac{letter-spacing:.05em}
+ .nh-rung .gia{margin-top:-10px}
+ .nh-rung .meta{line-height:1.45}
+ .nh-faq summary{font-size:16px}
+ .nh #cam-nhip,.nh #buoi-rieng{scroll-margin-top:28px}
+ .nh .nh-steps[style]{grid-template-columns:1fr!important}
+ .nh .nh-steps[style] .pic{height:176px!important}
+ .nh .nh-steps[style] .pic img{height:164px!important}
+ .nh .lesson summary{padding-block:10px}
+ .nh .nh-btn{white-space:normal}
+ .nv .btn{min-height:44px}
+ .nv-right>a:not(.btn){padding:8px 3px}
+ .nv-inner{padding-block:4px}
+}
+@media(max-width:350px){.nh-hub .nh-btn{padding-inline:9px}.nh-hub .nh-btn span{display:none}}

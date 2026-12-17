@@ -1,0 +1,1 @@
+{"name":"aim-mentoring","private":true,"scripts":{"build":"node tools/build.mjs","preview":"node tools/preview.mjs","report":"node tools/report.mjs","test":"node --test tools/*.test.mjs"},"dependencies":{"@netlify/blobs":"11.1.13"}}

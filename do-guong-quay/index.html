@@ -353,9 +353,11 @@ h1 {
   line-height: var(--leading-normal);
   transition: border-color 0.15s ease, background 0.15s ease;
 }
+@media (hover:hover) and (pointer:fine){
 .option-btn:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
+}
 }
 .option-btn.selected {
   border-color: var(--accent);
@@ -551,6 +553,37 @@ body{ font-weight:300; }
 h1,h2,h3{ font-weight:500 !important; letter-spacing:-0.03em; }
 button,.btn,[class*="btn"]{ border-radius:999px; }
 </style>
+<style>
+.nh-ve-nha{align-self:flex-start;margin-left:max(16px,calc(50% - 300px));min-height:44px;display:flex;align-items:center}
+.theme-toggle{position:absolute;width:44px;height:44px}
+.hourglass{margin:0 0 18px}
+.hourglass img{display:block;width:100%;height:clamp(150px,28vh,280px);object-fit:cover;object-position:50% 39%;border-radius:20px}
+#screen-intro .lead{font-size:clamp(16px,2vw,18px);line-height:1.5;margin-bottom:20px}
+#screen-intro a{color:var(--text-accent);text-underline-offset:3px}
+#screen-intro .privacy-note{font-size:14px;line-height:1.5}
+.intro-help{margin-top:20px;border-top:1px solid var(--border);font-size:15px;line-height:1.55}
+.intro-help summary{padding:14px 0;cursor:pointer;font-weight:500}
+.intro-help p{margin:0 0 12px}
+#btnResume{justify-content:center;min-height:48px}
+#btnResume[style*="inline-flex"] + #btnStart{background:transparent;color:var(--text-accent);border:1px solid var(--border-strong)}
+#btnResume[style*="inline-flex"]{background:var(--accent);color:var(--on-accent)}
+#btnShare[hidden]{display:none}
+#qText:focus{outline:none}
+@media(max-width:600px){
+ .wrap{padding:16px 18px 44px}
+ .hourglass img{height:clamp(114px,22svh,202px)}
+ #screen-intro h1{font-size:clamp(27px,7.7vw,34px);line-height:1.12}
+ #screen-intro .eyebrow{font-size:11px;letter-spacing:.085em}
+ .options{gap:8px;margin-bottom:10px}
+ .options .option-btn{border-radius:16px;padding:12px 14px;font-size:16px;line-height:1.4;min-height:50px}
+ .q-text{font-size:19px;line-height:1.36;margin-bottom:16px}
+ #btnBack,.btn-ghost{min-height:44px}
+ .progress-track{margin-bottom:18px}
+}
+@media(max-height:660px){.hourglass img{height:126px}.wrap{padding-top:10px}.q-text{font-size:17px}.options .option-btn{padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){.screen.active,.spinner{animation:none}.progress-fill,.bar-fill{transition:none}}
+</style>
+<script src="../counts.js" defer></script>
 </head>
 <body>
 <a class="nh-ve-nha" href="../">← Trang chủ</a>
@@ -561,21 +594,14 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
 
   <!-- ============ MÀN 1: CHÀO ============ -->
   <section class="screen active" id="screen-intro">
-    <div class="eyebrow">Trước khi cân nhắc một chương trình</div>
+    <div class="eyebrow">16 câu · 6 đến 8 phút · Miễn phí</div>
     <h1>Đo guồng quay của bạn</h1>
-    <figure style="margin:16px 0;max-width:520px"><img src="../assets/sam/w12.jpg" alt="Sam đặt đồng hồ cát cạnh tờ giấy 16 ô trống" width="1600" height="1194" style="width:100%;height:auto;border-radius:14px;display:block" /><figcaption style="font-size:14px;margin-top:8px">Sam, agent mình tự xây. Ảnh dựng bằng AI.</figcaption></figure>
-    <p class="lead">Mình sẽ hỏi bạn 16 câu, mất chừng 6 đến 8 phút thôi. Không có câu nào là đúng hay sai cả, bạn cứ trả lời thật lòng là được.</p>
-    <p class="lead">Sau cùng, bạn sẽ nhận được một bản đọc về chính cái guồng quay thời gian mình đang chạy: chỗ nào đang siết, chỗ nào vẫn còn chỗ thở, và một việc bạn có thể thử trong tuần mà không cần mua gì.</p>
-    <p class="scope-note">Một chia sẻ chân thành trước khi bắt đầu: 16 câu trắc nghiệm này được thiết kế tối ưu cho những ai đang trực tiếp xoay xở với một công việc số bận rộn, dù làm tự do hay làm công sở. Nếu bạn đang ở một nhịp nghỉ, đang tìm việc, làm nội trợ, chăm sóc người thân hoặc đã nghỉ hưu, các câu hỏi có thể không phản ánh đúng hoàn cảnh thực tế của bạn lúc này. Mình xin phép chia sẻ trước để bạn cân nhắc, tránh mất thời gian làm bài mà không nhận được kết quả như ý.</p>
-    <div class="meta-row">
-      <span class="meta-pill">16 câu</span>
-      <span class="meta-pill">6 đến 8 phút</span>
-      <span class="meta-pill">Không cần đăng ký</span>
-    </div>
-    <button class="btn-primary" id="btnStart">Bắt đầu đo</button>
-    <button class="btn-ghost" id="btnResume" style="width:100%; margin-top:10px; display:none;">Làm tiếp bài đo dở</button>
-    <p class="privacy-note">Mọi câu trả lời của bạn chỉ nằm lại trong trình duyệt này thôi chứ không gửi đi đâu hết. Nếu chẳng may có việc bận phải đi giữa chừng, app sẽ tự nhớ chỗ bạn đang làm dở ngay trên máy, lúc quay lại là làm tiếp được luôn chứ không phải bắt đầu lại từ đầu đâu.
-      <a href="cach-do.html" style="color:inherit;text-decoration:underline;">Bạn có thể bấm vào đây để xem bản đồ app đo</a></p>
+    <figure class="hourglass"><img src="../assets/sam/w12.jpg" alt="Sam đặt đồng hồ cát cạnh tờ giấy. Hình minh hoạ bằng AI." width="1600" height="1194" fetchpriority="high"></figure>
+    <p class="lead">Tuần qua, bạn dành bao nhiêu thời gian cho việc lặp lại trên máy tính? Đo thử để chọn một việc có thể làm gọn hơn.</p>
+    <button class="btn-ghost" id="btnResume" style="width:100%; margin-bottom:10px; display:none;">Làm tiếp bài đo dở</button>
+    <button class="btn-primary" id="btnStart">Bắt đầu đo <span aria-hidden="true">→</span></button>
+    <p class="privacy-note">Không cần đăng ký. Câu trả lời và điểm chỉ ở trên máy bạn. Trang đếm lượt theo từng bước. <a href="../thong-tin.html#bao-mat">Cách giữ riêng tư</a></p>
+    <details class="intro-help"><summary>Bài đo có hợp với mình?</summary><p>Bài đo dành cho người đang làm việc thường xuyên trên máy tính, dù làm tự do hay ở công ty. Nếu bạn đang nghỉ, tìm việc hoặc chủ yếu chăm sóc gia đình, kết quả có thể chưa sát với tuần của bạn.</p><p>Không có đáp án đúng sai. Nếu trình duyệt cho phép lưu, bạn có thể quay lại trên máy này để làm tiếp.</p><a href="cach-do.html">Xem cách tính điểm →</a></details>
   </section>
 
   <!-- ============ MÀN 2: CÂU HỎI ============ -->
@@ -586,7 +612,7 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
     </div>
 
     <div class="q-number" id="qNumber">C1 · Guồng quay</div>
-    <h2 class="q-text" id="qText">Câu hỏi</h2>
+    <h2 class="q-text" tabindex="-1" id="qText">Câu hỏi</h2>
     <div class="options" id="qOptions"></div>
 
     <div class="nav-row">
@@ -634,7 +660,7 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
     <div class="restart-row">
       <button class="btn-primary" id="btnSave" style="margin-bottom:12px;">Tải bản đọc</button>
       <button type="button" id="btnShare" class="btn-ghost" hidden>Chia sẻ bản đọc</button>
-      <p class="privacy-note" style="margin:0 0 16px;">Lưu về máy hoặc gửi cho người bạn tin trước khi quyết định. Vẫn không có gì gửi về phía mình.</p>
+      <p class="privacy-note" style="margin:0 0 16px;">Lưu về máy hoặc gửi cho người bạn tin trước khi quyết định. Mình không nhận bản đọc của bạn.</p>
       <button class="btn-ghost" id="btnRestart">Làm lại từ đầu</button>
     </div>
   </section>
@@ -979,6 +1005,8 @@ els.themeToggle.addEventListener('click', () => {
 
 /* ---------- intro ---------- */
 els.btnStart.addEventListener('click', () => {
+  if (els.btnResume.style.display === 'inline-flex' && !confirm('Làm lại sẽ xoá các câu bạn đã trả lời. Bạn muốn làm lại từ đầu?')) return;
+  window.aimCount?.('start');
   clearProgress();
   state.current = 0;
   state.answers = {};
@@ -991,9 +1019,11 @@ els.btnStart.addEventListener('click', () => {
   const saved = loadProgress();
   if (!saved) return;
   const answered = Object.keys(saved.answers).length;
+  els.btnStart.textContent = 'Làm lại từ đầu';
   els.btnResume.style.display = 'inline-flex';
   els.btnResume.textContent = `Làm tiếp bài đo dở (đã trả lời ${answered} trên ${CONFIG.questions.length} câu)`;
   els.btnResume.addEventListener('click', () => {
+    window.aimCount?.('start');
     state.answers = saved.answers;
     state.current = Math.min(saved.current, CONFIG.questions.length - 1);
     renderQuestion();
@@ -1027,6 +1057,12 @@ function renderQuestion() {
     els.qOptions.appendChild(btn);
   });
 
+  requestAnimationFrame(() => {
+    if (els.screenQuestion.classList.contains('active')) {
+      window.scrollTo(0, 0);
+      els.qText.focus({preventScroll:true});
+    }
+  });
   els.btnBack.style.visibility = state.current === 0 ? 'hidden' : 'visible';
 }
 
@@ -1069,6 +1105,7 @@ function goToAnalyzing() {
   setTimeout(() => {
     computeAndRenderResult();
     showScreen(els.screenResult);
+    window.aimCount?.('finish');
   }, 1500);
 }
 
@@ -1166,9 +1203,9 @@ function computeAndRenderResult() {
     doorHtml += `<a class="door-cta" href="${doorCfg.ctaHref}">${doorCfg.ctaLabel}</a>`;
     doorHtml += `<p class="door-note">Nếu cần liên hệ chung, gửi email về <a href="mailto:leconghoangstudio@gmail.com" style="color:inherit;">leconghoangstudio@gmail.com</a>. Chỉ cần tên và cách liên hệ; không gửi dữ liệu nhạy cảm, tài liệu công việc hoặc dữ liệu của người khác.</p>`;
   } else if (door === 'B') {
-    doorHtml += `<a class="door-cta door-cta-b" href="${doorCfg.ctaHref}">${doorCfg.ctaLabel}</a>`;
+    doorHtml += `<a data-offer="private" class="door-cta door-cta-b" href="${doorCfg.ctaHref}">${doorCfg.ctaLabel}</a>`;
     doorHtml += `<p class="door-note">${doorCfg.note}</p>`;
-    doorHtml += `<p class="door-note">Không tiện Zalo, gửi email về <a href="mailto:leconghoangstudio@gmail.com" style="color:inherit;">leconghoangstudio@gmail.com</a>. Chỉ cần tên, cách liên hệ và dịch vụ muốn tìm hiểu; không gửi dữ liệu nhạy cảm, tài liệu công việc hoặc dữ liệu của người khác.</p>`;
+    doorHtml += `<p class="door-note">Không tiện Zalo, gửi email về <a data-offer="private" href="mailto:leconghoangstudio@gmail.com" style="color:inherit;">leconghoangstudio@gmail.com</a>. Chỉ cần tên, cách liên hệ và dịch vụ muốn tìm hiểu; không gửi dữ liệu nhạy cảm, tài liệu công việc hoặc dữ liệu của người khác.</p>`;
   } else if (doorCfg.note) {
     // Cửa C: không có nút bán, chỉ lời chào tử tế, kèm một dòng cho người mà chỗ thở là nếp sống.
     doorHtml += `<p class="door-note">${doorCfg.note}</p>`;
@@ -1228,6 +1265,7 @@ els.btnRestart.addEventListener('click', () => {
   state.current = 0;
   state.answers = {};
   els.btnResume.style.display = 'none';
+  els.btnStart.textContent = 'Bắt đầu đo →';
   showScreen(els.screenIntro);
 });
 </script>
