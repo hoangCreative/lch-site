@@ -255,3 +255,26 @@
   .nh-end{ grid-template-columns:1fr; }
   .nh-end img{ order:2; height:200px; margin:0 auto; }
 }
+
+/* Ví dụ thực hành và người hướng dẫn */
+.mentor{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,72px);align-items:center}
+.mentor figure{margin:0}
+.mentor img{width:100%;border-radius:24px;display:block}
+.mentor figcaption{margin-top:12px}
+.lesson{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.lesson h2{font-size:clamp(30px,3.5vw,48px);line-height:1.1;letter-spacing:-.04em;font-weight:500}
+.readout,.one{padding:clamp(22px,3vw,38px);border-radius:22px;background:white}
+.readout{background:var(--sea);color:white;display:grid;gap:12px}
+.readout small{color:var(--lawn)}
+.lesson summary{cursor:pointer;color:var(--hoa);font-weight:500}
+.lesson details p{margin:12px 0}
+.one{max-width:760px;margin:auto}
+.example h3{font-size:clamp(20px,2vw,28px);font-weight:500;line-height:1.3;margin:16px 0}
+.example article:last-child{background:var(--sea);color:white;box-shadow:none}
+.nh #cam-nhip,.nh #buoi-rieng{scroll-margin-top:115px}
+.nh #cam-nhip:target{color:var(--sea)}
+.nh .nx-tier a.nh-btn{align-self:start}
+.nh-faq:has(details){display:block}
+.nh-hub .nh-bubble{left:-6%;max-width:150px}
+@media(max-width:980px){.nh-hub .nh-bubble{display:none}}
+@media(max-width:760px){.mentor{grid-template-columns:1fr}.mentor img{max-height:380px;object-fit:cover;object-position:center 22%}}

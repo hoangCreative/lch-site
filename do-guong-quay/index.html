@@ -565,7 +565,7 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
     <h1>Đo guồng quay của bạn</h1>
     <figure style="margin:16px 0;max-width:520px"><img src="../assets/sam/w12.jpg" alt="Sam đặt đồng hồ cát cạnh tờ giấy 16 ô trống" width="1600" height="1194" style="width:100%;height:auto;border-radius:14px;display:block" /><figcaption style="font-size:14px;margin-top:8px">Sam, agent mình tự xây. Ảnh dựng bằng AI.</figcaption></figure>
     <p class="lead">Mình sẽ hỏi bạn 16 câu, mất chừng 6 đến 8 phút thôi. Không có câu nào là đúng hay sai cả, bạn cứ trả lời thật lòng là được.</p>
-    <p class="lead">Sau cùng, bạn sẽ nhận được một bản đọc về chính cái guồng quay thời gian mình đang chạy: chỗ nào đang siết, chỗ nào vẫn còn chỗ thở, và mình cũng sẽ gợi ý một việc bạn có thể làm ngay trong tuần này để giải phóng bớt vài giờ rảnh mà không cần mua gì.</p>
+    <p class="lead">Sau cùng, bạn sẽ nhận được một bản đọc về chính cái guồng quay thời gian mình đang chạy: chỗ nào đang siết, chỗ nào vẫn còn chỗ thở, và một việc bạn có thể thử trong tuần mà không cần mua gì.</p>
     <p class="scope-note">Một chia sẻ chân thành trước khi bắt đầu: 16 câu trắc nghiệm này được thiết kế tối ưu cho những ai đang trực tiếp xoay xở với một công việc số bận rộn, dù làm tự do hay làm công sở. Nếu bạn đang ở một nhịp nghỉ, đang tìm việc, làm nội trợ, chăm sóc người thân hoặc đã nghỉ hưu, các câu hỏi có thể không phản ánh đúng hoàn cảnh thực tế của bạn lúc này. Mình xin phép chia sẻ trước để bạn cân nhắc, tránh mất thời gian làm bài mà không nhận được kết quả như ý.</p>
     <div class="meta-row">
       <span class="meta-pill">16 câu</span>
@@ -605,32 +605,35 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
   <!-- ============ MÀN 4: KẾT QUẢ ============ -->
   <section class="screen" id="screen-result">
     <div class="eyebrow">Bản đọc của bạn</div>
-    <h1 id="resultHeadline">Guồng quay của bạn</h1>
-    <img src="../assets/sam/c-t7.webp" alt="Sam ôm sổ, nhón gót: xong việc." width="485" height="1062" loading="lazy" style="width:110px;height:auto;display:block;margin:6px 0 22px" />
+    <h1 style="padding-right:70px" id="resultHeadline">Guồng quay của bạn</h1>
+    <img src="../assets/sam/c-t7.webp" alt="Sam ôm sổ, nhón gót: xong việc." width="485" height="1062" loading="lazy" style="width:58px;height:auto;float:right;margin:-48px 0 0 12px" />
 
     <div class="result-section">
-      <h2>Năm trục đo</h2>
+      <h2>Năm trục đo</h2><p style="font-size:14px;margin:0 0 20px">Mục đầu càng cao, áp lực càng lớn. Bốn mục sau cho thấy bạn đã chuẩn bị đến đâu để theo học.</p>
       <div id="barsWrap"></div>
     </div>
 
     <div class="result-section">
-      <h2>Điểm sáng và điểm cần lưu ý</h2>
+      <h2>Đọc kết quả của bạn</h2>
       <div class="narrative-card" id="narrativeHigh"></div>
       <div class="narrative-card" id="narrativeLow"></div>
     </div>
 
     <div class="result-section">
-      <h2>Một việc cắt ngay tuần này</h2>
+      <h2>Một việc thử trong tuần</h2>
       <div class="cut-card" id="cutSuggestion"></div>
     </div>
 
     <div class="result-section">
+      <span hidden id="fee-bat-nhip"><!--g:bat-nhip.gia_chu-->15 triệu một người<!--/g--></span>
+      <span hidden id="fee-buoi-1-1"><!--g:buoi-1-1.gia_chu-->1,5 triệu<!--/g--></span>
       <h2 id="doorHeading">Lối đi cho bạn</h2>
       <div class="door-card" id="doorCard"></div>
     </div>
 
     <div class="restart-row">
-      <button class="btn-primary" id="btnSave" style="margin-bottom:12px;">Lưu bản đọc</button>
+      <button class="btn-primary" id="btnSave" style="margin-bottom:12px;">Tải bản đọc</button>
+      <button type="button" id="btnShare" class="btn-ghost" hidden>Chia sẻ bản đọc</button>
       <p class="privacy-note" style="margin:0 0 16px;">Lưu về máy hoặc gửi cho người bạn tin trước khi quyết định. Vẫn không có gì gửi về phía mình.</p>
       <button class="btn-ghost" id="btnRestart">Làm lại từ đầu</button>
     </div>
@@ -643,7 +646,7 @@ button,.btn,[class*="btn"]{ border-radius:999px; }
 /* ============================================================================
    KHỐI CẤU HÌNH, sửa ngưỡng và điểm ở đây, không cần đụng chỗ nào khác.
    Mỗi câu hỏi có 4 lựa chọn, điểm 0 tới 3, thuộc một trong năm trục:
-   T1 Guồng quay, T2 Harness nghề, T3 Tư duy hệ, T4 Kỷ luật thân, T5 Kỷ luật học.
+   T1 Guồng quay, T2 Harness nghề, T3 Tư duy hệ, T4 Thực hành, T5 Kỷ luật học.
    Ngưỡng phần trăm và điều kiện ba cửa ra nằm trong CONFIG.thresholds
    và CONFIG.doorLogic (mô tả bằng lời, hàm tính ở dưới đọc đúng theo đây).
    ============================================================================ */
@@ -665,7 +668,7 @@ const CONFIG = {
     T1: "Guồng việc",
     T2: "Làm chủ nghề",
     T3: "Tư duy hệ",
-    T4: "Kỷ luật thân",
+    T4: "Thực hành",
     T5: "Nhịp tự học"
   },
   questions: [
@@ -782,27 +785,27 @@ const CONFIG = {
         { label: "Luôn cần người khác gật đầu mới dám làm", score: 0 }
       ]
     },
-    // ---------------- T4 · Kỷ luật thân (2 câu) ----------------
+    // ---------------- T4 · Thực hành (2 câu) ----------------
     {
       id: "C11",
       axis: "T4",
-      text: "Tuần vừa rồi bạn vận động thể chất ra mồ hôi mấy lần?",
+      text: "Tuần tới, bạn có thể dành lúc nào để thử lại cách làm vừa học?",
       options: [
-        { label: "Từ 3 lần trở lên", score: 3 },
-        { label: "Khoảng 1 đến 2 lần", score: 2 },
-        { label: "Không có nhưng trong tháng thì có", score: 1 },
-        { label: "Lâu lắm rồi không vận động", score: 0 }
+        { label: "Đã dành sẵn một khoảng trong lịch", score: 3 },
+        { label: "Biết hôm nào có thể thử, chưa chốt giờ", score: 2 },
+        { label: "Phải đợi xem tuần tới có rảnh không", score: 1 },
+        { label: "Tuần tới chưa thể dành thời gian", score: 0 }
       ]
     },
     {
       id: "C12",
       axis: "T4",
-      text: "Thói quen tập luyện thể thao của bạn đã duy trì được bao lâu rồi?",
+      text: "Trong hai tuần tới, bạn có việc nào sẽ lặp lại để so sánh hai lần làm?",
       options: [
-        { label: "Trên 1 năm và đã thành nếp sống", score: 3 },
-        { label: "Mới duy trì được vài tháng nay", score: 2 },
-        { label: "Mới bắt đầu quay lại gần đây", score: 1 },
-        { label: "Chưa có môn nào theo được lâu", score: 0 }
+        { label: "Có, đã biết hai lần sẽ làm khi nào", score: 3 },
+        { label: "Có việc lặp, chưa rõ ngày làm lại", score: 2 },
+        { label: "Mình còn đang tìm việc phù hợp", score: 1 },
+        { label: "Chưa có việc nào sẽ lặp lại", score: 0 }
       ]
     },
     // ---------------- T5 · Kỷ luật học (3 câu) ----------------
@@ -852,53 +855,36 @@ const CONFIG = {
       ]
     }
   ],
-  // Đoạn diễn giải khi một trục là CAO NHẤT của người trả lời.
-  narrativeHigh: {
-    T1: "Guồng việc của bạn đang siết rất căng. Những việc lặp đi lặp lại đang ăn mòn khoảng thời gian lẽ ra dành cho chuyên môn thực tế, khiến bạn phải trả giá bằng những buổi tối muộn mệt mỏi. Đây là chỗ đau rõ ràng nhất, cũng là nơi cần được tháo gỡ sớm nhất.",
-    T2: "Bạn nắm chuyên môn và công việc của mình rất chắc chắn. Bạn biết rõ đầu ra cần gì, có phương pháp riêng và ước lượng thời gian chuẩn xác. Đây là nền tảng cực tốt để bạn đưa AI vào trợ lực hiệu quả chứ không phải xây lại từ đầu.",
-    T3: "Tư duy hệ thống của bạn đang rất vững vàng. Bạn bẻ nhỏ được vấn đề, đóng gói được quy trình và tự đưa ra quyết định khi cần thiết. Kiểu tư duy này giúp bạn cực kỳ dễ dàng làm quen và làm chủ các công cụ công nghệ mới.",
-    T4: "Bạn duy trì được nhịp vận động thể chất đều đặn hàng tuần. Đây là bằng chứng thực tế cho thấy bạn có khả năng nuôi dưỡng một thói quen dài hạn, điều mà rất nhiều người thất bại khi xây dựng hệ thống mới vì thiếu đi tính kiên trì.",
-    T5: "Bạn vẫn liên tục học hỏi và nạp thêm kiến thức mới, không để đầu óc mình đứng yên một chỗ. Tinh thần chủ động này chính là lý do giúp một hệ thống làm việc mới có cơ hội bén rễ sâu sắc thay vì bị bỏ xó sau vài tuần thử nghiệm."
+  practiceTips: {
+    T2: "Chọn một sản phẩm bạn thấy tốt và ghi ra hai điều bạn sẽ kiểm trước khi dùng.",
+    T3: "Ghi lại từng bước của một việc quen thuộc. Đánh dấu chỗ cần bạn kiểm tra.",
+    T4: "Chọn một việc sẽ lặp lại và dành một khoảng trong lịch để thử lần hai.",
+    T5: "Thử học một thao tác nhỏ rồi tự làm lại mà không nhìn hướng dẫn."
   },
-  // Đoạn diễn giải khi một trục là THẤP NHẤT của người trả lời.
-  narrativeLow: {
-    T1: "Ngày làm việc của bạn hiện tại vẫn còn những khoảng thở tự nhiên. Guồng quay chưa siết đến mức bạn cần một hệ thống lớn để giải phóng sức lao động. Đây không phải điểm yếu, chỉ là chưa đến lúc bạn cần phải can thiệp thôi.",
-    T2: "Có thể bạn chưa quen gọi tên rõ ràng đầu ra của từng đầu việc, hoặc phương pháp làm việc riêng vẫn còn mờ nhạt. Đây là điểm nên làm rõ trước khi giao việc cho bất kỳ hệ thống nào, kể cả AI, bởi vì máy móc chỉ nhân bản được những gì đã có khuôn mẫu sẵn.",
-    T3: "Tư duy sắp xếp và hệ thống của bạn có thể vẫn đang trong quá trình định hình. Tài liệu chưa ngăn nắp, việc mới phát sinh còn hay bị trì hoãn. Không sao cả, nhiều khi do việc dồn dập quá nhanh chứ không phải do bạn thiếu ngăn nắp. Chỉ là một guồng việc mới sẽ cần một điểm tựa vững vàng hơn để chạy thật êm.",
-    T4: "Nhịp vận động của bạn đang phải tạm gác lại. Có thể do quỹ thời gian và tâm trí của bạn đang phải dồn hết để gánh vác những trách nhiệm lớn lao khác trong cuộc sống, hoàn toàn không phải vì bạn thiếu kỷ luật. Khi nào cuộc sống có lại những khoảng thở, đây sẽ là thói quen giúp bạn tái tạo năng lượng tốt nhất.",
-    T5: "Đã lâu rồi bạn chưa có thời gian đọc trọn vẹn một cuốn sách hay học một kỹ năng mới. Điều này rất bình thường khi tâm trí bạn đang phải ưu tiên cho những việc cấp bách trước mắt, không phải do bạn lười biếng. Khi guồng việc được tháo gỡ bớt, bạn sẽ tự khắc có lại không gian để nạp thêm những điều mới mẻ."
-  },
-  // Đoạn thay lời khen khi KHÔNG trục nào vượt ngưỡng (kể cả trục cao nhất).
-  narrativeHighFallback: "Dù đây là trục có điểm số nhỉnh hơn cả, mình thấy nó vẫn chưa chạm tới ngưỡng hoạt động tự nhiên của bạn. Điều này có thể do bạn vừa trả lời hơi nhanh nên chưa phản ánh hết thực tế, hoặc thực sự tuần này bạn đang phải gồng gánh quá nhiều áp lực khiến các guồng quay đều tạm chậm lại. Khi lòng thong thả hơn, bạn thử đo lại một lần xem sao nhé.",
   // Bốn biến thể gợi ý cắt-ngay, chọn theo đáp án C1 (mức 0 tới 3).
   cutSuggestionByC1: [
-    "Ngày làm việc của bạn hiện tại tương đối dễ thở, chưa cần phải cắt giảm gì khẩn cấp. Nếu muốn thử sức, bạn hãy chọn một việc lặp đi lặp lại nhỏ nhất trong tuần, viết ra đúng ba bước thực hiện để lần sau cứ thế làm theo khuôn có sẵn.",
-    "Hãy chọn đúng một việc lặp lại trong tuần này như một email gửi khách hay một báo cáo định kỳ. Viết nó ra thành một cái khung mẫu trên giấy hoặc ghi chú điện thoại để lần sau chỉ việc lấy ra dùng lại, chưa cần dùng đến công cụ phức tạp nào cả.",
-    "Hãy chọn ra đầu việc lặp đi lặp lại đang tiêu tốn nhiều thời gian nhất của bạn trong tuần này. Thử tự hỏi mình nếu phải bàn giao việc này cho người khác trong một buổi thì bạn sẽ viết hướng dẫn thế nào. Hãy viết thử phần hướng dẫn đó ra trước, dù chưa bàn giao cho ai cả.",
-    "Những việc lặp đi lặp lại đang nuốt chửng ban ngày của bạn, đẩy việc chuyên môn chính vào ban đêm. Hành động cắt ngay tuần này: chọn đúng một việc lặp bạn thấy ghét nhất, tính thử xem một tuần nó ngốn hết bao nhiêu phút rồi viết con số đó ra giấy. Nhìn thấy con số thực tế là bước đầu tiên để bạn tháo gỡ nó."
+    "Bạn cho biết việc lặp chiếm ít thời gian. Nếu có hôm phải làm muộn, hãy ghi lại xem thời gian đã đi đâu.",
+    "Việc lặp chiếm khoảng một phần tư ngày. Chọn một email hay gửi và viết sẵn phần giữ nguyên cho lần tới.",
+    "Bạn cho biết việc lặp chiếm khoảng nửa ngày. Hãy chọn một báo cáo hoặc email hay viết lại. Bấm giờ lần này, thử để AI soạn nháp lần sau rồi so cả thời gian bạn sửa.",
+    "Việc lặp chiếm gần cả ngày. Hãy ghi số phút dành cho một việc trong ba lần liên tiếp và khoanh phần giống nhau để thử giao cho AI."
   ],
-  // Nội dung Ba cửa ra, lời mời lấy NGUYÊN VĂN từ spec.
   doors: {
     A: {
-      label: "Cửa A · Bắt Nhịp, 4 lõi + 4 lab trong 5 tuần (15.000.000đ)",
-      quote: "Guồng quay công việc của bạn khá khớp với những gì Bắt Nhịp được thiết kế để giải quyết. Bắt Nhịp đang nhận đăng ký, nhóm tối đa 3 người.",
-      note: "Bản đo này chỉ giúp bạn nhận diện độ phù hợp, không tự tạo ra đăng ký hay giữ chỗ. Muốn vào lớp thì bạn nhắn mình; điều khoản và tổng tiền được gửi trước để bạn tự quyết.",
-      ctaLabel: "Đăng ký Bắt Nhịp",
-      ctaHref: "https://aimentoringlch.netlify.app/bat-nhip.html#hoc-phi"
+      label: "Bắt Nhịp · " + document.getElementById("fee-bat-nhip").textContent,
+      quote: "Nếu muốn có người xem và sửa cùng bạn, hãy mang hai việc vào nhóm tối đa 3 người. Trong 5 tuần, bạn có 4 buổi học và 4 buổi thực hành.",
+      ctaLabel: "Xem cách học và học phí",
+      ctaHref: "../bat-nhip.html#hoc-phi"
     },
     B: {
-      label: "Cửa B · Buổi tư vấn 1 kèm 1 kéo dài 3 giờ (sắp mở)",
-      quote: "Bạn đang thực sự quá tải, nhưng có lẽ chưa phải lúc để xây một hệ thống lớn. Bạn xứng đáng được tháo gỡ ngay một đầu việc cụ thể. Trong buổi 1 kèm 1 kéo dài 3 giờ này, mình và bạn sẽ cùng ngồi lại để cắt phăng việc nặng nề nhất.",
-      note: "Buổi 1 kèm 1 chưa mở, chưa nhận đăng ký hay thanh toán. Muốn được báo khi mở, bạn nhắn mình tên và cách liên hệ; đừng gửi dữ liệu nhạy cảm, tài liệu công việc hay dữ liệu của người khác.",
-      ctaLabel: "Nhắn Zalo để được báo",
+      label: "Buổi 1 kèm 1 · " + document.getElementById("fee-buoi-1-1").textContent,
+      quote: "Bạn có thể thử gợi ý trên trước. Nếu muốn làm cùng mình, trong 3 giờ mình cùng bạn tạo 5 bộ hướng dẫn cho AI, thử trên việc của bạn và tập cách tự sửa.",
+      note: "Chỉ cần nhắn tên và hỏi lịch buổi 1 kèm 1. Đừng gửi tài liệu công việc hay thông tin riêng tư.",
+      ctaLabel: "Hỏi lịch qua Zalo",
       ctaHref: "https://zalo.me/0906300191"
     },
     C: {
-      label: "Cửa C · Chưa phải lúc",
-      quote: "Có lẽ đây chưa phải là thời điểm phù hợp nhất để bạn tham gia khóa học này. Đừng vội chi tiêu cho những thứ bản thân chưa thực sự cần đến lúc này. Bạn hãy cứ lưu lại bản đọc này, khi nào công việc bận rộn hơn hoặc khi bạn thực sự cần tối ưu hóa thời gian, mình luôn ở đây đợi bạn.",
-      note: "Nếu bạn đang ở giai đoạn chuyển giao hoặc dồn sức cho những ưu tiên quan trọng khác của cuộc sống, hãy trân trọng khoảng thời gian này nhé. Kết quả đo lường này chỉ là một tham khảo nhỏ, hy vọng sẽ mang lại cho bạn thêm góc nhìn để sắp xếp công việc khi bước vào những nhịp điệu mới trong tương lai. Mình luôn đồng hành cùng bạn.",
-      ctaLabel: "",
-      ctaHref: ""
+      label: "Bạn chưa cần mua gì",
+      quote: "Hãy lưu bản đọc và thử một thay đổi nhỏ trong tuần này. Khi công việc thay đổi, bạn có thể quay lại đo."
     }
   }
 };
@@ -919,7 +905,7 @@ const state = {
 const STORE_KEY = 'dgq-progress';
 function saveProgress() {
   try {
-    localStorage.setItem(STORE_KEY, JSON.stringify({ current: state.current, answers: state.answers }));
+    localStorage.setItem(STORE_KEY, JSON.stringify({ version: 2, current: state.current, answers: state.answers }));
   } catch (e) {}
 }
 function clearProgress() {
@@ -931,6 +917,11 @@ function loadProgress() {
     if (!raw) return null;
     const data = JSON.parse(raw);
     if (!data || !data.answers || Object.keys(data.answers).length === 0) return null;
+    if (data.version !== 2) {
+      delete data.answers.C11;
+      delete data.answers.C12;
+      data.current = CONFIG.questions.findIndex(q => !data.answers[q.id]);
+    }
     return data;
   } catch (e) { return null; }
 }
@@ -1147,23 +1138,16 @@ function computeAndRenderResult() {
     });
   });
 
-  // Trục cao nhất, thấp nhất
-  let highAxis = axisOrder[0], lowAxis = axisOrder[0];
-  axisOrder.forEach(ax => {
-    if (pctByAxis[ax] > pctByAxis[highAxis]) highAxis = ax;
-    if (pctByAxis[ax] < pctByAxis[lowAxis]) lowAxis = ax;
-  });
-
-  // chỉ khen khi trục cao nhất THẬT SỰ vượt ngưỡng; không thì nói thật
-  const highPassed = axisPassed(highAxis, pctByAxis[highAxis]);
-  els.narrativeHigh.innerHTML = `
-    <span class="tag high">Cao nhất · ${CONFIG.axisNames[highAxis]}</span>
-    <p>${highPassed ? CONFIG.narrativeHigh[highAxis] : CONFIG.narrativeHighFallback}</p>
-  `;
-  els.narrativeLow.innerHTML = `
-    <span class="tag low">Cần chú ý · ${CONFIG.axisNames[lowAxis]}</span>
-    <p>${CONFIG.narrativeLow[lowAxis]}</p>
-  `;
+  const pressure = axisPassed('T1', pctByAxis.T1);
+  const gaps = axisOrder.slice(1).filter(ax => !axisPassed(ax, pctByAxis[ax]));
+  const workload = pressure
+    ? 'Bạn đang chịu áp lực công việc. Hãy tính cả thời gian kiểm tra và sửa khi thử giao một phần việc cho AI.'
+    : 'Áp lực công việc chưa tới ngưỡng gợi ý học. Bạn có thể thử một thay đổi nhỏ trước.';
+  const readiness = gaps.length
+    ? 'Bạn có thể chuẩn bị thêm về ' + gaps.map(ax => CONFIG.axisNames[ax].toLowerCase()).join(', ') + '. ' + CONFIG.practiceTips[gaps[0]]
+    : 'Bạn đã đạt cả bốn tiêu chí về việc làm, cách tổ chức, thực hành và tự học. Nếu muốn thử, hãy so sánh hai lần làm cùng một việc.';
+  els.narrativeHigh.innerHTML = '<span class="tag">Áp lực công việc</span><p>' + workload + '</p>';
+  els.narrativeLow.innerHTML = '<span class="tag low">Khả năng thực hành</span><p>' + readiness + '</p>';
 
   // Gợi ý cắt-ngay theo C1
   const c1Ans = state.answers['C1'];
@@ -1176,7 +1160,7 @@ function computeAndRenderResult() {
   els.doorHeading.textContent = doorCfg.label;
 
   els.doorCard.className = 'door-card door-' + door.toLowerCase();
-  let doorHtml = `<div class="door-label">${doorCfg.label}</div>`;
+  let doorHtml = "";
   doorHtml += `<p class="door-quote">${doorCfg.quote}</p>`;
   if (door === 'A') {
     doorHtml += `<a class="door-cta" href="${doorCfg.ctaHref}">${doorCfg.ctaLabel}</a>`;
@@ -1203,15 +1187,12 @@ function computeAndRenderResult() {
   lines.push('Năm trục:');
   axisOrder.forEach(ax => lines.push(`- ${CONFIG.axisNames[ax]}: ${pctByAxis[ax]}%`));
   lines.push('');
-  lines.push(`Cao nhất, ${CONFIG.axisNames[highAxis]}: ${CONFIG.narrativeHigh[highAxis]}`);
-  lines.push('');
-  lines.push(`Cần chú ý, ${CONFIG.axisNames[lowAxis]}: ${CONFIG.narrativeLow[lowAxis]}`);
-  lines.push('');
-  lines.push(`Một việc cắt-ngay cho tuần này: ${CONFIG.cutSuggestionByC1[c1Score]}`);
+  lines.push(workload, "", readiness, "");
+  lines.push(`Một việc thử trong tuần: ${CONFIG.cutSuggestionByC1[c1Score]}`);
   lines.push('');
   lines.push(`${doorCfg.label}. ${doorCfg.quote}`);
   lines.push('');
-  lines.push('Nếu bạn nhận được bản đọc này từ người thân của mình, họ không cần bạn phải đưa ra quyết định hay khuyên nhủ gì đâu, họ chỉ muốn chia sẻ để bạn thấu hiểu một tuần làm việc và gánh nặng họ đang mang diễn ra thế nào thôi.');
+
   state.resultText = lines.join('\n');
 }
 
@@ -1219,9 +1200,7 @@ function computeAndRenderResult() {
 els.btnSave.addEventListener('click', () => {
   const text = state.resultText;
   if (!text) return;
-  if (navigator.share) {
-    navigator.share({ title: 'Bản đọc guồng quay', text: text }).catch(() => {});
-  } else {
+
     const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -1231,8 +1210,17 @@ els.btnSave.addEventListener('click', () => {
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
 });
+const shareButton = document.getElementById('btnShare');
+if (navigator.share) {
+  shareButton.hidden = false;
+  shareButton.addEventListener('click', async () => {
+    try { await navigator.share({title: 'Bản đọc guồng quay', text: state.resultText}); }
+    catch (error) {
+      if (error.name !== 'AbortError') shareButton.textContent = 'Chưa chia sẻ được. Bạn có thể tải bản đọc.';
+    }
+  });
+}
 
 /* ---------- restart ---------- */
 els.btnRestart.addEventListener('click', () => {

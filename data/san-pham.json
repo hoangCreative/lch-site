@@ -1,6 +1,6 @@
 {
  "_ghi_chu": "Nguồn sự thật duy nhất cho tên gói, giá, trạng thái. Sửa ở đây rồi chạy: python3 tools/dien-gia.py. Không viết tay giá trong trang.",
- "_cap_nhat": "2026-12-15",
+ "_cap_nhat": "2026-12-17",
  "goi": {
   "do-guong-quay": {
    "ten": "Đo guồng quay",
@@ -32,7 +32,7 @@
    "thoi_luong": "5 tuần, nhóm tối đa 3 người",
    "trang_thai": "mo",
    "trang": "bat-nhip.html",
-   "hinh_thuc": "4 buổi lõi 90 phút và 4 buổi thực hành 45 đến 60 phút qua Google Meet, trong 5 tuần, nhóm tối đa 3 người, kiểm tiếp tới ngày 30"
+   "hinh_thuc": "4 buổi học 90 phút và 4 buổi thực hành 45 đến 60 phút qua Google Meet, trong 5 tuần, nhóm tối đa 3 người, kiểm tiếp tới ngày 30"
   },
   "cam-nhip": {
    "ten": "Cầm Nhịp",
@@ -42,7 +42,7 @@
    "gia_chu": "từ 45 triệu",
    "thoi_luong": "90 ngày, 1 kèm 1",
    "trang_thai": "mo",
-   "trang": "bat-nhip.html#hoc-phi",
+   "trang": "bat-nhip.html#cam-nhip",
    "hinh_thuc": "1 kèm 1 trong 90 ngày, theo phạm vi; báo giá riêng bằng văn bản trước khi làm"
   },
   "phien-phan-chieu": {
@@ -80,16 +80,15 @@
    "trang": "doanh-nghiep.html"
   },
   "buoi-1-1": {
-   "ten": "Buổi 1 kèm 1 ba giờ",
-   "bac": "",
-   "so": "",
-   "don_vi": "",
-   "gia_chu": "Chưa nhận đăng ký hay thanh toán",
-   "thoi_luong": "",
-   "hinh_thuc": "Chưa mở",
-   "trang_thai": "chua-mo",
-   "_cho_duyet": "Câu hỏi 3: khác Phiên Phản Chiếu hay bỏ dòng này. LCH chưa phán.",
-   "trang": ""
+   "ten": "Buổi 1 kèm 1",
+   "bac": "Muốn thử cùng Hoàng",
+   "so": "1,5",
+   "don_vi": "triệu",
+   "gia_chu": "1,5 triệu",
+   "thoi_luong": "3 giờ",
+   "hinh_thuc": "3 giờ cùng Hoàng, tạo 5 bộ hướng dẫn AI cho việc của bạn và thực hành cách tự sửa",
+   "trang_thai": "mo",
+   "trang": "bat-nhip.html#buoi-rieng"
   }
  },
  "bang_gia_dieu_khoan": [
