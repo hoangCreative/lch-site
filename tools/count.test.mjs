@@ -50,3 +50,34 @@ test('release verification reads storage and keeps synthetic counts out of repor
  assert.equal((await collect(post('visit',{'x-aim-check':'readback'}),drop)).status,503);
  assert.equal((await collect(post('visit'),store)).headers.has('x-aim-verified'),false);
 });
+test('lesson events and seven-day report exclude content, old rows and synthetic probes', async () => {
+  const store = new Memory();
+  const steps = ['trial-view','trial-start','trial-edit','trial-review','trial-finish',
+    'trial-copy','trial-measure','trial-course','trial-contact'];
+  for (const step of steps) {
+    assert.equal((await collect(post(step),store)).status,204);
+    assert.equal(store.rows.get(day()+'/'+step),1);
+  }
+  assert.equal((await collect(post('trial-start:2'),store)).status,400);
+  await collect(post('trial-review',{'sec-gpc':'1'}),store);
+  await collect(post('trial-edit',{dnt:'1'}),store);
+  await collect(post('trial-copy',{'x-aim-check':'readback'}),store);
+  await collect(post('trial-start'),store,Date.now()-6*86400000);
+  await collect(post('trial-finish'),store,Date.now()-7*86400000);
+  assert.equal(store.rows.get(day()+'/trial-review'),1);
+  assert.equal(store.rows.get(day()+'/trial-edit'),1);
+  const html=summary(store.rows);
+  assert.match(html,/Sao chép mẫu thành công<\/span><b>1</);
+  assert.match(html,/Mở mẫu trong số đã chọn lời dặn <b>50%/);
+  assert.match(summary([[day()+'/visit',5]]),/Chưa ghi nhận bước học thử/);
+});
+test('practice, question and offer aggregates omit content and test traffic',async()=>{
+ const store=new Memory();
+ for(const key of ['apply-open','apply-answer','apply-hit','apply-solved','question-1','question-16','view-cam']){
+   assert.equal((await collect(post(key),store)).status,204);
+   await collect(post(key,{'x-aim-check':'readback'}),store);
+ }
+ for(const key of ['question-17','apply-hit:1','question-4=B','view-name'])assert.equal((await collect(post(key),store)).status,400);
+ const report=summary(store.rows);
+ for(const label of ['Đúng ngay lần đầu','Hiện câu 16','Hiện câu 1'])assert(report.includes(label+'</span><b>1</b>'));
+});

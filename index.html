@@ -4,19 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Lê Công Hoàng · Học dùng AI cho việc thật, cùng Sam</title>
-<meta name="description" content="Giao bớt việc lặt vặt cho AI, từng bước, bằng tiếng Việt dễ hiểu. Đo thử miễn phí, rồi chọn gói hợp với bạn." />
+<meta name="description" content="Thử duyệt một tin nhắn do AI soạn. Cùng Lê Công Hoàng và Sam tìm ra điều còn thiếu, rồi áp dụng vào việc của bạn. Học thử miễn phí." />
 <link rel="canonical" href="https://aimentoringlch.netlify.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Lê Công Hoàng" />
 <meta property="og:title" content="Lê Công Hoàng · Học dùng AI cho việc thật, cùng Sam" />
-<meta property="og:description" content="Giao bớt việc lặt vặt cho AI, từng bước, bằng tiếng Việt dễ hiểu. Đo thử miễn phí, rồi chọn gói hợp với bạn." />
+<meta property="og:description" content="Thử duyệt một tin nhắn do AI soạn. Cùng Lê Công Hoàng và Sam tìm ra điều còn thiếu, rồi áp dụng vào việc của bạn. Học thử miễn phí." />
 <meta property="og:image" content="https://aimentoringlch.netlify.app/assets/og-bat-nhip-sam.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:url" content="https://aimentoringlch.netlify.app/" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Lê Công Hoàng · Học dùng AI cho việc thật, cùng Sam" />
-<meta name="twitter:description" content="Giao bớt việc lặt vặt cho AI, từng bước, bằng tiếng Việt dễ hiểu. Đo thử miễn phí, rồi chọn gói hợp với bạn." />
+<meta name="twitter:description" content="Thử duyệt một tin nhắn do AI soạn. Cùng Lê Công Hoàng và Sam tìm ra điều còn thiếu, rồi áp dụng vào việc của bạn. Học thử miễn phí." />
 <meta name="twitter:image" content="https://aimentoringlch.netlify.app/assets/og-bat-nhip-sam.jpg" />
 <link rel="icon" href="assets/podcast/mark.png" />
 <script>try{var t=localStorage.getItem('lch-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
@@ -24,6 +24,10 @@
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="nhip.css" />
 <script src="counts.js" defer></script>
+<link rel="stylesheet" href="thu-sam.css">
+<script defer src="thu-sam.js"></script>
+<link rel="stylesheet" href="mentor.css">
+<script defer src="mentor.js"></script>
 </head>
 <body id="top">
 
@@ -48,51 +52,140 @@
     <div class="nh-hub">
       <div class="txt">
         <span class="nh-pill"><i class="sea"></i>Lê Công Hoàng · AI cho việc thật</span>
-        <h1>Việc lặt vặt đang ăn mất <em>buổi tối</em> của bạn?</h1>
-        <p class="lead">Mình cùng bạn thử giao việc cho AI, từng bước bằng tiếng Việt, trên chính việc bạn đang làm.</p>
+        <h1>AI viết rất khéo.<br><em>Bạn dám gửi chưa?</em></h1>
+        <p class="lead">“Chị cứ yên tâm, sáng mai em giao.” Nghe ổn quá, sao khách lại lỡ việc? Cùng Hoàng và Sam thử sửa một tin nhắn cho kịp lúc.</p>
         <div class="nh-row">
-          <a class="nh-btn nh-btn--hoa" href="do-guong-quay/">Đo thử miễn phí <span aria-hidden="true">→</span></a>
-          <a class="nh-btn nh-btn--paper" href="#cac-goi">Xem các gói <span aria-hidden="true">→</span></a>
+          <a class="nh-btn nh-btn--hoa" href="#thu-sam">Học thử cùng Sam <span aria-hidden="true">↓</span></a>
+          <a class="nh-btn nh-btn--paper" href="do-guong-quay/">Đo thử miễn phí <span aria-hidden="true">→</span></a>
         </div>
-        <p class="nh-note"><!--g:do-guong-quay.thoi_luong-->16 câu, 6 đến 8 phút<!--/g-->. Không cần để lại số điện thoại.</p>
+        <p class="nh-note">Học thử miễn phí · 3 bước · Không cần đăng ký</p>
       </div>
       <div class="sam">
-        <p class="nh-bubble"><b>Sam</b> đây. Mình bắt đầu nhé?</p>
+        <p class="nh-bubble"><b>Sam</b> soạn rồi. Bạn duyệt giúp mình nha?</p>
         <img src="assets/sam/c-t5.webp" width="567" height="1031" alt="Sam, robot bọc len không mặt, mặc áo len xanh, giơ tay chào, tay kia cầm cuốn sổ cam." fetchpriority="high" />
       </div>
     </div>
   </section>
 
-  <!-- 2. TRƯỚC VÀ SAU -->
-  <section class="nh-sec nh-w" data-screen-label="Trước và sau">
-    <div class="nh-head-c">
-      <span class="nh-pill"><i></i>Chuyện của rất nhiều người</span>
-      <h2 class="nh-h2">Cùng một cái bàn.<br /><span class="soft">Khác nhau ở chỗ ai làm việc vặt.</span></h2>
-    </div>
-    <div class="nh-ba">
-      <figure>
-        <img class="nh-img" src="assets/sam/w5.jpg" width="1600" height="893" loading="lazy" alt="Chiều muộn, Sam ngồi trước bàn gỗ ngổn ngang sổ mở dở, giấy rời và hai điện thoại úp." />
-        <figcaption><b>Bây giờ.</b> Năm cuốn sổ mở dở, hai cái điện thoại, việc nào cũng đang chờ bạn.</figcaption>
-      </figure>
-      <figure>
-        <img class="nh-img" src="assets/sam/w6.jpg" width="1600" height="893" loading="lazy" alt="Cùng cái bàn buổi sáng: chỉ còn một tờ giấy chia ô, sổ khép gọn, Sam đặt xuống một ly cà phê." />
-        <figcaption><b>Sau khi giao được việc vặt.</b> Một tờ giấy, một ly cà phê, đầu óc để dành cho việc chính.</figcaption>
-      </figure>
-    </div>
-    <p class="nh-note" style="margin-top:12px">Sam là trợ lý AI mình tự xây. Ảnh dựng bằng AI để minh hoạ, không phải lời hứa về kết quả.</p>
-  </section>
+  <section class="nh-w lesson-wrap" aria-labelledby="lesson-title">
+    <div id="thu-sam">
+      <div class="inbox">
+        <img src="assets/sam/w5.jpg" loading="lazy" width="1600" height="893" alt="Sam ngồi bên cuốn sổ và hai chiếc điện thoại trên bàn.">
+        <div class="messages" id="flower-story">
+          <span class="nh-cap">18:07 · Ca trực của bạn đến 19:30</span>
+          <h2 id="lesson-title">Mai khai trương.<br>Hoa tới kịp không?</h2>
+          <p><b>Chị Mai · Khách đặt hoa</b>“Sáng mai chị cắt băng lúc 9 giờ. Em giao trước 8 rưỡi được hông?”</p>
+          <p><b>Kho nhắn riêng</b>“Hoa xong rồi. Anh đang tìm xe, trước 7 giờ tối anh báo lại.”</p>
+        </div>
+        <div class="messages" id="new-story" hidden>
+          <span class="nh-cap">Lê Công Hoàng · Đổi vai</span>
+          <h2>“Content is king,<br>context is everything!”</h2>
+          <p>Cùng một câu “Em sẽ báo lại lúc 7 giờ”, người này thấy yên tâm, người kia đã lỡ việc. Điều gì làm câu ấy đổi nghĩa?</p>
+        </div>
+      </div>
+      <div class="work" id="paper-lesson">
+        <h3>Bạn sẽ nhắn gì cho chị Mai?</h3>
+        <p>Chị vừa nhắn thêm lúc 18:12. Em trai chị có thể ghé lấy hoa nhưng phải đi lúc 18:30. Bạn có thể gọi kho và trả lời trong 10 phút.</p>
+        <p>Hãy thử soạn một câu trả lời trước khi mở gợi ý.</p>
+        <details><summary>Xem gợi ý</summary>
+          <p>“Hoa đã xong rồi chị ơi. Em chưa chốt được xe sáng mai. Em hỏi kho xem bên mình ghé lấy ngay được không, rồi báo chị chậm nhất 18:22 nhé.”</p>
+          <p>Cho AI biết lúc nào người nhận cần quyết định, điều gì đã chắc và việc gì bạn làm được trước giờ đó.</p>
+        </details>
+        <small>Bật JavaScript để thử cả ba cách trả lời cùng Sam.</small>
+      </div>
+      <div class="work" id="work" role="region" aria-labelledby="lesson-step choose-title" tabindex="-1" hidden>
+        <div class="road"><span id="lesson-step">1 / 3 · Chọn lời dặn</span><span aria-hidden="true"><i></i><i></i><i></i></span></div>
+        <div id="choose">
+          <h3 id="choose-title">Bạn nhờ Sam trả lời thế nào?</h3>
+          <p>Chọn một cách giao việc để xem tin nhắn Sam sẽ soạn.</p>
+          <div class="replies">
+            <button type="button">Giữ khách yên tâm. Báo hoa đã xong và hẹn giao trước 8 rưỡi.</button>
+            <button type="button">Báo hoa đã xong. Hẹn 7 giờ 15 tối nhắn lại chuyện xe.</button>
+            <button type="button">Chờ có xe rồi báo giờ giao một lần cho chắc.</button>
+          </div>
+          <small>Tình huống mô phỏng · Tin nhắn chỉ dùng để thực hành.</small>
+        </div>
+        <div id="draft" hidden>
+          <h3 id="draft-title">Sam soạn thế này.</h3>
+          <blockquote id="initial"></blockquote>
+          <p id="consequence"></p>
+          <div class="fresh"><b>18:12 · Chị Mai nhắn thêm</b>“Chị có thể nhờ em trai ghé lấy. Nhưng tới 6 rưỡi nó phải đi rồi. Giờ chị tính sao em?”</div>
+          <button class="nh-btn nh-btn--hoa" id="revise">Sửa tin cho kịp →</button>
+          <button class="back" id="again">Thử cách khác</button>
+        </div>
+        <div id="edit" hidden>
+          <h3 id="edit-title">Chị Mai còn 18 phút.</h3>
+          <p>Kho hẹn 19:00 mới báo về xe. Em trai chị Mai phải đi lúc 18:30. Bạn có thể gọi kho ngay và nhắn lại trong 10 phút.</p>
+          <label for="message">Bạn sẽ nhắn gì cho chị Mai?</label>
+          <textarea id="message" aria-describedby="hint" rows="5" maxlength="500" autocomplete="off"></textarea>
+          <button class="nh-btn nh-btn--hoa" id="review">Đối chiếu với Hoàng →</button>
+          <p id="hint" role="status"></p>
+          <button class="back" id="previous">Xem lại tin của khách</button>
+        </div>
+        <div id="reviewed" hidden>
+          <h3 id="reviewed-title">Chị Mai còn kịp chọn cách lấy hoa không?</h3>
+          <b>Tin bạn vừa sửa</b>
+          <blockquote id="mine"></blockquote>
+          <b>Một cách trả lời để bạn so lại</b>
+          <blockquote>“Hoa xong rồi chị ơi. Em chưa chốt được xe sáng mai. Để em hỏi kho xem em trai chị ghé lấy ngay được không. Chậm nhất 6 giờ 22 tối nay em nhắn lại chị, kể cả khi kho chưa trả lời.”</blockquote>
+          <div id="clock">
+            <label for="promise">Thử đổi giờ báo lại <output id="when" for="promise">18:22</output></label>
+            <input type="range" id="promise" min="0" max="53" value="0" aria-describedby="remaining">
+            <div class="ticks" aria-hidden="true"><span>18:22</span><span>19:15</span></div>
+            <div id="remaining" role="status"></div>
+          </div>
+          <p id="lesson-insight"></p>
+          <p><b>So lại tin của bạn.</b> Chị biết điều gì đã chắc, ai sẽ làm gì tiếp và mấy giờ chị có thể quyết định chưa?</p>
+          <button class="nh-btn nh-btn--hoa" id="apply">Thử một tình huống mới →</button>
+          <button class="back" id="finish-lesson">Lấy mẫu ngay</button>
+          <button class="back" id="improve">Sửa thêm</button>
+        </div>
+        <div id="transfer" hidden>
+          <h3 id="transfer-title">Chọn một việc gần với bạn.</h3>
+          <p>Sam có sẵn một bản nháp. Lần này, bạn là người duyệt.</p>
+          <div id="sectors" class="replies"></div>
+          <button class="back" id="return-review">Xem lại chuyện chị Mai</button>
+        </div>
+        <div id="challenge" hidden>
+          <h3 id="challenge-title"></h3>
+          <p id="scene"></p>
+          <blockquote id="suggestion"></blockquote>
+          <b>Bạn cần hỏi gì trước khi duyệt?</b>
+          <div class="replies" id="answers"></div>
+          <div id="reason" role="status"></div>
+          <button id="use-case" hidden class="nh-btn nh-btn--hoa">Mang cách hỏi này về dùng →</button>
+          <button class="back" id="switch-case">Đổi tình huống</button>
+        </div>
+        <div id="takeaway" hidden>
+          <div class="signature">“Content is king, context is everything!”<small>Lê Công Hoàng</small></div>
+          <h3 id="takeaway-title">Lần tới, cho AI biết người nhận cần quyết định gì.</h3>
+          <p id="task-context">Thử thay phần trong ngoặc bằng việc bạn cần làm hôm nay.</p>
+          <label for="brief">Lời dặn của bạn cho AI</label>
+          <textarea id="brief" rows="8" autocomplete="off">Soạn một tin nhắn ngắn giúp người nhận quyết định [việc gì] trước [thời hạn của họ].
 
-  <!-- 3. BA BƯỚC -->
+Điều đã xác nhận là […]
+Việc còn chờ là […]
+Tôi có thể làm […] và báo lại lúc […]
+
+Nếu mốc của tôi quá muộn hoặc thiếu dữ kiện, hãy hỏi lại trước khi viết. Để tôi duyệt lời hứa trước khi gửi.</textarea>
+          <button class="nh-btn nh-btn--hoa" id="copy-lesson">Sao chép mẫu</button>
+          <button class="back" id="retry">Làm lại từ đầu</button>
+          <p role="status" id="copied"></p>
+          <div class="next"><a data-lesson="trial-measure" href="do-guong-quay/">Tìm việc đang ngốn giờ của bạn →</a><a data-lesson="trial-course" href="bat-nhip.html#cho-ai">Thử bắt lỗi cùng Hoàng →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="nh-sec nh-w" id="thu-kiem">
     <div class="mentor">
       <figure><img src="assets/lch-tokyo-2022.jpg" alt="Lê Công Hoàng tại Liên hoan phim quốc tế Tokyo năm 2022" loading="lazy"><figcaption class="nh-cap">Ảnh thật · Tokyo IFF 2022 · Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Le_Cong_Hoang_from_%22Glorious_Ashes%22_at_Red_Carpet_of_the_Tokyo_International_Film_Festival_2022_(52460466017)_(cropped).jpg" target="_blank" rel="noopener">D.T. Johnson, CC BY 2.0</a></figcaption></figure>
       <div class="lesson">
-        <span class="nh-pill"><i class="sea"></i>Một lần kiểm tra chính trang này</span>
-        <h2>Mình là Hoàng.<br>Thử bắt lỗi cùng mình nhé.</h2>
+        <span class="nh-pill"><i class="sea"></i>Một lần Hoàng sửa bài đo</span>
+        <h2>Hai kết luận trái nhau.<br>Bạn tin câu nào?</h2>
         <p>Mình sáng lập marillCreative và trực tiếp kèm bạn trong lớp. Khi xem một bản nháp của AI, mình hỏi “Dựa vào đâu mà kết luận như vậy?”</p>
         <p>Thử với bài đo trên trang này. Khi cả năm mục cùng đạt 67%, bản cũ đưa ra hai nhận xét về cùng một tuần làm việc.</p>
         <div class="readout"><small>Kết quả thử · Bản cũ</small><p>“Guồng quay công việc của bạn đang siết rất căng.”</p><p>“Guồng quay chưa siết đến mức bạn cần một hệ thống lớn để giải phóng sức lao động.”</p></div>
-        <details><summary>Vì sao lại có cả hai câu?</summary><p>Bản cũ lấy mục cao nhất và thấp nhất để viết nhận xét. Khi cả năm bằng nhau, nó chọn cùng một mục hai lần. Bây giờ bài đo tách áp lực công việc khỏi khả năng theo học và kiểm từng mục theo ngưỡng riêng.</p><p>Đó là cách mình kèm bạn. Tìm chỗ dễ sai, sửa cách làm rồi thử lại đúng trường hợp từng gây lỗi.</p><a href="do-guong-quay/">Thử bài đo mới →</a></details>
+        <details><summary>Vì sao lại có cả hai câu?</summary><p>Bản cũ lấy mục cao nhất và thấp nhất để viết nhận xét. Khi cả năm bằng nhau, nó chọn cùng một mục hai lần. Bây giờ bài đo tách áp lực công việc khỏi khả năng theo học và kiểm từng mục theo ngưỡng riêng.</p><p>Đó là cách mình kèm bạn. Tìm chỗ dễ sai, sửa cách làm rồi thử lại đúng trường hợp từng gây lỗi.</p><div class="readout fixed"><small>Cách kiểm tra lại</small><p>Cả năm mục cùng 67%. Mục nào thấp nhất?</p><p>Không có mục nào thấp hơn bốn mục còn lại. Muốn nhận xét từng mục, phải so với tiêu chí của chính mục đó.</p></div><a href="do-guong-quay/cach-do.html">Xem cách tính để tự kiểm tra →</a></details>
         <a href="ve-lch.html">Tìm hiểu thêm về Hoàng →</a>
       </div>
     </div>
@@ -129,35 +222,52 @@
     <div class="nh-head-c">
       <span class="nh-pill"><i class="sea"></i>Các gói</span>
       <h2 class="nh-h2">Bạn đang ở đâu?<br /><span class="soft">Chọn cách bạn muốn học.</span></h2>
-      <p style="max-width:600px">Nếu chưa rõ mình cần gì, bạn có thể bắt đầu với bài đo miễn phí.</p>
+      <p style="max-width:600px">Bạn có thể thử miễn phí trước. Nếu đang cân nhắc học cùng mình, hãy chọn việc bạn muốn tự làm được.</p>
     </div>
+    <div class="guide" id="chon-cach-hoc" hidden>
+      <div class="questions" role="group" aria-label="Bạn muốn làm gì?">
+        <button type="button" aria-pressed="true">Tìm việc đáng giao cho AI</button>
+        <button type="button" aria-pressed="false">Thử cùng Hoàng trong một buổi</button>
+        <button type="button" aria-pressed="false">Tự làm lại hai việc mỗi tuần</button>
+        <button type="button" aria-pressed="false">Cùng xây quy trình riêng</button>
+      </div>
+      <div class="route" aria-live="polite" aria-atomic="true">
+        <div class="small-label">Có thể bắt đầu từ đây</div>
+        <h3 id="route-title"></h3>
+        <strong id="route-price"></strong>
+        <p id="route-goal"></p>
+        <p id="route-limit"></p>
+        <a id="route-link" class="nh-btn nh-btn--lawn"></a>
+      </div>
+    </div>
+    <div class="guide-note">Xem tất cả lựa chọn</div>
     <div class="nh-ladder">
       <a class="nh-rung" href="do-guong-quay/">
         <span class="pic"><img src="assets/sam/c-q2.webp" width="465" height="1042" loading="lazy" alt="" /></span>
         <span><span class="bac"><!--g:do-guong-quay.bac-->Mới tò mò<!--/g--></span><h3><!--g:do-guong-quay.ten-->Đo guồng quay<!--/g--></h3><span class="meta"><!--g:do-guong-quay.thoi_luong-->16 câu, 6 đến 8 phút<!--/g-->. Xem việc lặp chiếm bao nhiêu thời gian và chọn một việc để thử.</span></span>
         <span class="gia"><!--g:do-guong-quay.gia_chu-->Miễn phí<!--/g--></span>
       </a>
-      <a class="nh-rung" data-offer="video" href="https://zalo.me/0906300191" target="_blank" rel="noopener">
+      <a class="nh-rung" data-interest="view-video" data-offer="video" href="https://zalo.me/0906300191" target="_blank" rel="noopener">
         <span class="pic"><img src="assets/sam/c-t7.webp" width="485" height="1062" loading="lazy" alt="" /></span>
         <span><span class="bac"><!--g:khoa-video.bac-->Muốn tự học<!--/g--><span class="nh-tag">Sắp mở</span></span><h3><!--g:khoa-video.ten-->Khoá video Timeless mindset · AI<!--/g--></h3><span class="meta">Video ngắn, <!--g:khoa-video.thoi_luong-->học theo nhịp của bạn<!--/g-->. Nhắn Zalo để giữ chỗ.</span></span>
         <span class="gia"><!--g:khoa-video.so-->1<!--/g--> <small><!--g:khoa-video.don_vi-->triệu<!--/g--></small></span>
       </a>
-      <a class="nh-rung" href="bat-nhip.html#buoi-rieng">
+      <a class="nh-rung" data-interest="view-private" href="bat-nhip.html#buoi-rieng">
         <span class="pic"><img src="assets/sam/c-t1.webp" loading="lazy" alt=""></span>
         <span><span class="bac">Muốn làm thử cùng Hoàng</span><h3>Buổi 1 kèm 1</h3><span class="meta">3 giờ cùng tạo 5 bộ hướng dẫn để AI làm theo cách của bạn.</span></span>
         <span class="gia"><!--g:buoi-1-1.gia_chu-->1,5 triệu<!--/g--></span>
       </a>
-      <a class="nh-rung" href="bat-nhip.html">
+      <a class="nh-rung" data-interest="view-bat" href="bat-nhip.html">
         <span class="pic"><img src="assets/sam/c-t3.webp" width="710" height="1063" loading="lazy" alt="" /></span>
         <span><span class="bac"><!--g:bat-nhip.bac-->Muốn học có người kèm<!--/g--></span><h3><!--g:bat-nhip.ten-->Bắt Nhịp<!--/g--></h3><span class="meta"><!--g:bat-nhip.thoi_luong-->5 tuần, nhóm tối đa 3 người<!--/g-->. Hai việc thật của bạn chạy được bằng AI.</span></span>
         <span class="gia"><!--g:bat-nhip.so-->15<!--/g--> <small><!--g:bat-nhip.don_vi-->triệu / người<!--/g--></small></span>
       </a>
-      <a class="nh-rung" href="bat-nhip.html#cam-nhip">
+      <a class="nh-rung" data-interest="view-cam" href="bat-nhip.html#cam-nhip">
         <span class="pic"><img src="assets/sam/c-a3.webp" width="702" height="1050" loading="lazy" alt="" /></span>
         <span><span class="bac"><!--g:cam-nhip.bac-->Muốn mình làm cùng<!--/g--></span><h3><!--g:cam-nhip.ten-->Cầm Nhịp<!--/g--></h3><span class="meta"><!--g:cam-nhip.thoi_luong-->90 ngày, 1 kèm 1<!--/g-->. Mình cùng bạn dựng quy trình cho bài toán riêng.</span></span>
         <span class="gia"><!--g:cam-nhip.so-->Từ 45<!--/g--> <small><!--g:cam-nhip.don_vi-->triệu<!--/g--></small></span>
       </a>
-      <a class="nh-rung" href="co-van.html">
+      <a class="nh-rung" data-interest="view-advisor" href="co-van.html">
         <span class="pic"><img src="assets/sam/c-a4.webp" width="600" height="1102" loading="lazy" alt="" /></span>
         <span><span class="bac"><!--g:co-van.bac-->Điều hành công ty, cần người đi dài<!--/g--></span><h3><!--g:co-van.ten-->Cố vấn đồng hành<!--/g--></h3><span class="meta"><!--g:co-van.thoi_luong-->sáu tháng<!--/g-->, gặp đều, cùng gỡ việc của cả công ty.</span></span>
         <span class="gia"><!--g:co-van.so-->15<!--/g--> <small><!--g:co-van.don_vi-->triệu / tháng<!--/g--></small></span>

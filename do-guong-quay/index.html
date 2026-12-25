@@ -1036,6 +1036,7 @@ function renderQuestion() {
   const total = CONFIG.questions.length;
   const q = CONFIG.questions[state.current];
   const num = state.current + 1;
+  window.aimCount?.('question-'+num);
 
   els.progressLabel.textContent = `Câu ${num} trên ${total}`;
   const pct = Math.round((num / total) * 100);

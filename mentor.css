@@ -1,0 +1,42 @@
+.guide,.proof{display:grid;grid-template-columns:1fr 1.13fr;border-radius:26px;overflow:hidden;background:white;align-items:stretch}
+.guide [hidden],.guide[hidden],.proof [hidden]{display:none}
+.guide>div,.proof>div{padding:clamp(20px,3.5vw,48px);min-width:0}
+.guide .route{background:#113e32;color:white}
+.guide h3,.proof h3{font-size:clamp(24px,2.3vw,34px);font-weight:500;letter-spacing:-.025em;line-height:1.2;margin:12px 0}
+.guide strong{color:#c5f6a1;font-size:16px;font-weight:500}
+.guide p,.proof p,.proof b,.proof label{font-size:15px;line-height:1.55;margin:14px 0}
+.guide #route-limit{border-top:1px solid #ffffff42;padding-top:14px;color:#e2f0e3}
+.guide .nh-btn,.proof .nh-btn{white-space:normal;max-width:100%;text-align:left}
+.guide-note,.small-label{font-size:12px;font-weight:500;letter-spacing:.09em;text-transform:uppercase}
+.guide-note{margin:32px 0 14px}
+.questions{display:grid;gap:10px;align-content:center}
+.questions button{font:400 16px/1.45 var(--font-sans);text-align:left;cursor:pointer;background:white;border:1px solid #c6c9c5;border-radius:15px;color:var(--charcoal);min-height:48px;padding:14px 16px}
+.questions button:hover:enabled,.questions button[aria-pressed=true]{color:#12543b;background:#edf7eb;border-color:#19734d}
+.questions button[aria-pressed=true]{box-shadow:inset 4px 0 #19734d}
+.questions button:disabled{cursor:default;opacity:1}
+.questions button:focus-visible,.proof summary:focus-visible,.guide a:focus-visible{outline:3px solid #e17b2b;outline-offset:3px}
+.paper{background:#f2e7d5;display:flex;flex-direction:column;justify-content:center}
+.draft-note{padding:18px;border-left:4px solid #bb440b;background:#fffaf2;margin:16px 0}
+.draft-note p{margin-bottom:0;font-size:19px}
+.proof .small-label,.paper small{color:#67442c}
+.judge{align-self:center}
+#meeting{scroll-margin-top:18px}
+#explanation:not(:empty){padding:14px 16px;margin:14px 0;background:#f6f6f0;border-radius:14px}
+#explanation p{margin:0 0 10px}
+#method{margin:12px 0}
+#method summary,.jump,.fee-terms{font-weight:500;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;display:block;padding:12px 0}
+#checklist{display:block;width:100%;box-sizing:border-box;padding:14px;font:400 16px/1.5 var(--font-sans);color:var(--charcoal);background:white;border:1px solid #968e80;border-radius:12px;margin:8px 0 14px}
+.nh .nh-deep .fee-terms,.nh .nh-deep .fee-terms:hover{color:white}
+@media(max-width:760px){
+ .guide,.proof{grid-template-columns:minmax(0,1fr)}
+ .questions button{padding:10px 12px;font-size:15px}
+ .paper h3{font-size:22px}
+ .paper .draft-note{padding:12px;margin:6px 0 10px}
+ .draft-note p{font-size:17px;margin-top:5px}
+ .judge h3{margin-top:0}
+ .guide>div,.proof>div{padding:18px}
+ .nh .nh-rung{grid-template-columns:56px minmax(0,1fr);gap:10px}
+ .nh .nh-rung .gia{white-space:normal;margin-top:0}
+ .nh .nh-rung .pic{width:56px;height:56px}
+ .nh .nh-rung .pic img{height:54px}
+}
