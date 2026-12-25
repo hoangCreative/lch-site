@@ -1,5 +1,23 @@
 export const storeName='aim-daily-v1';
+export const lessonSteps = {
+ 'trial-view':'Thấy câu hỏi đầu tiên',
+ 'trial-start':'Chọn lời dặn cho Sam',
+ 'trial-edit':'Mở bước sửa tin',
+ 'trial-review':'Sửa tin và xem đối chiếu',
+ 'trial-finish':'Mở mẫu giao việc',
+ 'trial-copy':'Sao chép mẫu thành công',
+ 'trial-measure':'Từ mẫu sang bài đo',
+ 'trial-course':'Từ mẫu sang cách học',
+ 'trial-contact':'Bấm liên hệ sau khi mở mẫu'
+};
+export const practice={
+ 'apply-open':'Mở tình huống mới','apply-answer':'Đã thử trả lời','apply-hit':'Đúng ngay lần đầu','apply-solved':'Đã chọn đúng, kể cả sau gợi ý'
+};
+export const interests={'view-private':'Buổi riêng','view-bat':'Bắt Nhịp','view-cam':'Cầm Nhịp','view-advisor':'Cố vấn','view-video':'Video · mở Zalo'};
+export const questions=Object.fromEntries(Array.from({length:16},(_,i)=>['question-'+(i+1),'Hiện câu '+(i+1)]));
 export const labels={
+ ...practice,...questions,...interests,
+ ...lessonSteps,
  visit:'Vào website',intro:'Mở bài đo',start:'Bắt đầu hoặc làm tiếp',finish:'Nhận bản đọc',
  after:'Bấm hỏi sau khi đo',contact:'Bấm liên hệ từ mọi lối vào',
  'ask-private':'Buổi riêng','ask-bat':'Bắt Nhịp','ask-cam':'Cầm Nhịp','ask-video':'Khoá video',

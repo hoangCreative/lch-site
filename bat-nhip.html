@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="nhip.css" />
 <script src="counts.js" defer></script>
+<link rel="stylesheet" href="mentor.css">
+<script defer src="mentor.js"></script>
 </head>
 <body id="top">
 
@@ -50,7 +52,7 @@
       <span class="nh-pill"><i class="sea"></i>Bắt Nhịp · học cùng Lê Công Hoàng</span>
       <h1>Mua lại <em>thời gian</em><br />của chính bạn.</h1>
       <p class="nh-cap" style="max-width:420px">5 tuần · Tối đa 3 người · Bạn tự làm lại được hai việc với AI</p>
-      <div class="nh-row"><button class="nh-btn nh-btn--hoa js-book" type="button">Đăng ký Bắt Nhịp <span aria-hidden="true">→</span></button><a class="nh-btn nh-btn--paper" href="#cach-hoc">Xem cách học <span aria-hidden="true">→</span></a></div>
+      <div class="nh-row"><button class="nh-btn nh-btn--hoa js-book" type="button">Đăng ký Bắt Nhịp <span aria-hidden="true">→</span></button><a class="nh-btn nh-btn--paper" href="#cho-ai">Thử một bài <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -58,10 +60,34 @@
     <div class="nh-head-c"><span class="nh-pill"><i class="sea"></i>Lớp này dành cho ai?</span>
     <h2 class="nh-h2">Bạn đã dùng AI.<br><span class="soft">Sao vẫn phải sửa cả tối?</span></h2>
     <p>Bạn làm một mình, viết báo cáo, gửi đề xuất hoặc tổng hợp cuộc họp mỗi tuần? Hãy mang hai việc hay lặp lại vào lớp. Đây là một ví dụ về cách mình cùng bạn sửa.</p></div>
-    <div class="nh-g3 example">
-      <article class="nh-card"><span class="nh-cap">01 · Ghi chú minh hoạ</span><h3>“Lan gửi báo giá. Thứ Sáu cả nhóm họp lại.”</h3><p>Bạn nhờ AI tóm tắt ai phụ trách việc gì và hạn giao.</p></article>
-      <article class="nh-card"><span class="nh-cap">02 · Bản nháp cần kiểm</span><h3>“Lan gửi báo giá trước thứ Sáu.”</h3><p>Đọc rất xuôi. Nhưng thứ Sáu là ngày họp. Ai đã hẹn hạn gửi báo giá?</p></article>
-      <article class="nh-card"><span class="nh-cap">03 · Sau khi sửa</span><h3>“Lan gửi báo giá. Hạn gửi chưa chốt.”</h3><p>Lần sau, bạn yêu cầu AI đánh dấu những hạn chưa rõ và kiểm lại với ghi chú gốc trước khi gửi.</p></article>
+    <div class="proof" id="meeting">
+      <div class="paper">
+        <span class="small-label" id="round">01 / 02 · Ghi chú cuộc họp</span>
+        <h3 id="minutes">“Lan gửi báo giá. Thứ Sáu cả nhóm họp lại.”</h3>
+        <div class="draft-note">
+          <span class="small-label">AI viết vào biên bản</span>
+          <p id="draft-note">“Lan gửi báo giá trước thứ Sáu.”</p>
+        </div>
+        <small>Tình huống minh họa cách học trong lớp.</small>
+      </div>
+      <div class="judge">
+        <h3 id="question" tabindex="-1">Bạn duyệt dòng này chứ?</h3>
+        <div id="options" class="questions" hidden>
+          <button type="button">Duyệt. Ghi chú đã có đủ căn cứ.</button>
+          <button type="button">Khoan. AI đã thêm một lời hẹn.</button>
+        </div>
+        <div id="explanation" role="status"></div>
+        <button type="button" class="nh-btn nh-btn--hoa" id="next-note" hidden>Thử với ghi chú khác →</button>
+        <details id="method" open>
+          <summary>Lấy mẫu kiểm biên bản</summary>
+          <p>Thứ Sáu là ngày họp. Nếu chưa ai chốt hạn gửi, mình ghi “Hạn gửi chưa chốt”.</p>
+          <label for="checklist">Lời dặn có thể dùng ngay</label>
+          <textarea id="checklist" rows="6" readonly>Từ ghi chú dưới đây, lập bảng gồm công việc, người phụ trách, hạn giao và câu gốc làm căn cứ. Chỗ nào thiếu, ghi “chưa chốt”. Phân biệt ngày họp với hạn giao. Cuối bảng, liệt kê những câu tôi cần hỏi lại trước khi gửi biên bản.</textarea>
+          <button type="button" class="nh-btn nh-btn--hoa" id="copy-note" hidden>Sao chép mẫu</button>
+          <p role="status" id="copy-result"></p>
+        </details>
+        <a class="jump" href="#cach-hoc">Xem chương trình 5 tuần ↓</a>
+      </div>
     </div>
   </section>
 
@@ -154,6 +180,7 @@
         <span class="nh-pill"><i class="lawn"></i>Học phí Bắt Nhịp</span>
         <p class="nh-num"><!--g:bat-nhip.so-->15<!--/g--><small><!--g:bat-nhip.don_vi-->triệu / người<!--/g--></small></p>
         <p style="max-width:420px">Bạn được hướng dẫn trên hai việc của mình và theo dõi thêm 30 ngày sau buổi thực hành cuối. Học phí chưa gồm phí công cụ AI.</p>
+        <a class="fee-terms" href="thong-tin.html#dieu-khoan">Nếu buổi đầu không hợp, báo trước buổi thứ hai để được hoàn 100% trong 7 ngày. Xem điều khoản →</a>
         <div><button class="nh-btn nh-btn--lawn js-book" type="button">Đăng ký Bắt Nhịp <span aria-hidden="true">→</span></button></div>
       </div>
       <div class="facts">

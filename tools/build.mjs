@@ -5,7 +5,7 @@ rmSync('dist',{force:true,recursive:true});
 mkdirSync('dist');
 for(const name of readdirSync('.')){
   if((/\.(html|css|js)$/.test(name) && name!=='report.html') ||
-    ['assets','do-guong-quay','_redirects','robots.txt','sitemap.xml','data'].includes(name)){
+    ['assets','do-guong-quay','_redirects','robots.txt','sitemap.xml'].includes(name)){
     cpSync(name,'dist/'+name,{recursive:true});
   }
 }
