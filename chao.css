@@ -1,18 +1,18 @@
 /* Popup chào: chỉ hiện cho người vào từ mã QR trên thẻ (?tu=the) */
-.chao{border:0;padding:0;margin:auto auto 0;width:100%;max-width:460px;max-height:94dvh;overflow:auto;background:none;color:#fff;font-family:Lexend,'Be Vietnam Pro',system-ui,sans-serif;font-weight:400;font-size:16px;line-height:1.5}
+.chao{border:0;padding:0;margin:auto auto 0;width:100%;max-width:460px;max-height:94dvh;overflow:auto;border-radius:28px 28px 0 0;background:#09814A;color:#fff;font-family:Lexend,'Be Vietnam Pro',system-ui,sans-serif;font-weight:400;font-size:16px;line-height:1.5}
 .chao::backdrop{background:rgba(43,38,34,.62)}
 .chao:focus{outline:0}
 .chao *{box-sizing:border-box}.chao p,.chao h2{margin:0}
-.chao .sam{position:absolute;right:14px;top:0;height:330px;width:auto;z-index:1}
-.chao .than{position:relative;margin-top:110px;padding:24px 24px 18px;border-radius:28px 28px 0 0;background:#09814A}
-.chao .nguoi{display:flex;flex-direction:column;gap:12px;width:120px;min-height:200px;line-height:1.35}
+.chao .x{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(43,38,34,.55);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.chao .doi{display:grid;grid-template-columns:1fr 1fr;gap:4px}.chao .doi img{display:block;width:100%;height:min(205px,29dvh);object-fit:cover}
+.chao .than{padding:18px 24px}
+.chao .nguoi{display:flex;gap:14px;align-items:center;line-height:1.35}
 .chao .nguoi img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:35% 20%;flex:none}
-.chao h2{margin:14px 0 14px;font-weight:500;font-size:clamp(34px,10vw,41px);line-height:1.14;letter-spacing:-.035em;color:#fff;text-wrap:balance}
+.chao h2{margin:20px 0 14px;font-weight:500;font-size:clamp(34px,10vw,41px);line-height:1.14;letter-spacing:-.035em;color:#fff;text-wrap:balance}
 .chao h2 span,.chao h2 em{display:block}.chao h2 em{font-style:normal;color:#9CEC5B}
 .chao .giai{margin-bottom:28px;font-size:16px}
 .chao .nut{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;border-radius:99px;background:#9CEC5B;color:#2B2622;font-weight:500;font-size:17px;text-decoration:none}
 .chao .phu{display:block;width:100%;min-height:44px;margin-top:6px;border:0;background:none;color:#fff;font:400 15px Lexend,sans-serif;cursor:pointer}
 .chao .anh{font-size:11px;opacity:.8;margin-top:6px;text-align:center}
 .chao button:focus-visible,.chao a:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media(max-width:379px){.chao .sam{height:290px;right:8px}}
-@media(max-height:700px){.chao .sam{height:250px;right:12px}.chao .than{margin-top:80px;padding:18px 20px 10px}.chao .nguoi{width:112px;min-height:152px;gap:8px}.chao h2{margin:8px 0 10px}.chao .giai{margin-bottom:18px}}
+@media(max-height:700px){.chao .than{padding:18px 20px 10px}.chao h2{margin:20px 0 10px}.chao .giai{margin-bottom:18px}}
