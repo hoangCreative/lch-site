@@ -4,7 +4,7 @@
  if(guide){
    const paths=[
     ['[href="do-guong-quay/"]','16 câu, 6 đến 8 phút','Nhìn lại một tuần và chọn một việc lặp lại để thử.','Chưa có việc cụ thể để mang vào lớp? Cứ dừng ở bài miễn phí.','Đo thử miễn phí'],
-    ['[data-interest="view-private"]','3 giờ, 1 kèm 1','Cùng viết 5 bộ hướng dẫn và thử những việc tốn công nhất.','Bạn sẽ tự thử tiếp sau buổi học. Nếu muốn có người xem từng lần sửa trong nhiều tuần, hãy cân nhắc Bắt Nhịp.','Xem buổi riêng'],
+    ['[data-interest="view-private"]','3 giờ, 1 kèm 1','Cùng viết lời dặn cho một việc hay lặp, chạy thử và bấm giờ trước, sau.','Bạn sẽ tự thử tiếp sau buổi học. Nếu muốn có người xem từng lần sửa trong nhiều tuần, hãy cân nhắc Bắt Nhịp.','Xem buổi riêng'],
     ['[data-interest="view-bat"]','5 tuần, tối đa 3 người','Tự làm lại hai việc từ đầu đến cuối, có người xem từng bản sửa. Theo dõi thêm 30 ngày.','Cần dành thời gian cho 4 buổi học, 4 buổi thực hành và bài tập. Học phí chưa gồm công cụ AI.','Thử một bài trước khi quyết định'],
     ['[data-interest="view-cam"]','90 ngày, 1 kèm 1','Cùng thiết kế hệ thống cho một bài toán riêng và thử ít nhất một quy trình đến khi chạy được.','Nếu mới cần sửa vài lời dặn cho AI, hãy xem buổi riêng trước.','Xem phạm vi đồng hành']
    ];
