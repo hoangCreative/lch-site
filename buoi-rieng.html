@@ -35,7 +35,17 @@
 .br-me{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;align-items:center}
 .br-me img{width:100%;max-height:520px;object-fit:cover;object-position:center 20%;border-radius:20px}
 .nh details{border-top:1px solid var(--charcoal);padding:16px 0}.nh summary{cursor:pointer;font-weight:500;min-height:28px}.nh details p{margin-top:10px;max-width:680px}
-@media(min-width:900px){.nh .br-hero{min-height:860px}.nh .br-hero{padding-top:56px}.nh .br-hero h1{max-width:1100px;font-size:64px}.nh .br-hero h1 span{display:block}.nh .br-hero .bg img{height:56%;object-position:50% 40%}}
+.br-mo{background:#e7e7ea;color:#2a2622;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;min-height:680px}
+.br-mo-chu{padding:56px 0 56px 56px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:20px}
+.br-mo h1{font-weight:500;font-size:clamp(38px,5.4vw,72px);line-height:1.06;letter-spacing:-.04em;color:inherit;text-transform:none;margin:0}.br-mo h1 span{display:block;white-space:nowrap}
+.br-mo p{margin:0;max-width:500px;color:inherit}.br-mo .br-mo-phu{font-size:clamp(17px,1.9vw,24px);line-height:1.3;font-weight:500}
+.br-mo-hinh{position:relative;display:flex;flex-direction:column;align-items:center;padding-top:48px}
+.br-mo .nh-row{justify-content:flex-start}
+.br-mo-hinh img{height:620px;width:auto;margin-top:auto;margin-bottom:-130px}
+.br-lich{display:flex;gap:8px;margin-bottom:20px}.br-lich span{width:88px;background:#fff;text-align:center;box-shadow:0 6px 16px rgba(0,0,0,.12);padding-bottom:8px;transform:rotate(-3deg)}.br-lich span:nth-child(even){transform:rotate(3deg)}
+.br-lich i{display:block;background:#c2410c;color:#fff;font-style:normal;font-size:13px;padding:4px 0}.br-lich b{display:block;font-size:36px;line-height:1.3;font-weight:600}.br-lich small{font-size:12px}
+.br-mo-ghi{position:absolute;right:16px;bottom:12px;font-size:12px;background:#e7e7ea;border-radius:6px;padding:2px 6px}
+@media(max-width:860px){.br-mo{grid-template-columns:1fr;min-height:0}.br-mo-chu{padding:20px 16px 0;gap:12px}.br-mo .nh-pill{font-size:12.5px;padding-left:0;padding-right:0}.br-mo .nh-btn{font-size:13px;padding:10px 14px}.br-mo-hinh{padding-top:24px}.br-mo-hinh img{height:380px;margin-bottom:-60px}.br-lich{margin-bottom:8px}.br-lich span{width:72px}.br-lich b{font-size:28px}.br-lich small{font-size:11px}}
 .br-q mark{white-space:nowrap}
 @media(max-width:600px){.br-row{grid-template-columns:1fr;gap:4px}}
 </style>
@@ -57,12 +67,14 @@
 </nav>
 
 <main class="nh">
-<section class="nh-w" style="padding-top:12px"><div class="nh-hero nh-hero--top br-hero">
-<div class="bg"><img src="assets/sam/w5.jpg" width="1600" height="893" alt="Sam, robot bọc len không mặt, ngồi bên bàn gỗ đầy sổ và giấy." fetchpriority="high"></div>
-<span class="nh-pill"><i class="sea"></i>Buổi 1 kèm 1 · 3 giờ qua Google Meet · 1,5 triệu</span>
-<h1><span>Mang một việc hay lặp.</span> <span>Làm tới nơi, có bấm giờ.</span></h1>
-<p style="max-width:520px">Mình cùng bạn viết lời dặn cho AI, chạy thử trên mẫu cũ của bạn, sửa chỗ nó làm sai, rồi bấm giờ lại.</p>
-<div class="nh-row"><a class="nh-btn nh-btn--hoa" href="https://zalo.me/0906300191" target="_blank" rel="noopener">Hỏi lịch qua Zalo <span aria-hidden="true">→</span></a><a class="nh-btn nh-btn--paper" href="#vi-du">Xem một ví dụ</a></div></div></section>
+<section class="nh-w" style="padding-top:12px"><div class="br-mo">
+<div class="br-mo-chu"><span class="nh-pill"><i class="sea"></i>Buổi 1 kèm 1 · 3 giờ qua Google Meet · 1,5 triệu</span>
+<h1><span>Giá thì bạn quyết.</span> <span>Gõ thì để AI.</span></h1>
+<p class="br-mo-phu">Chỗ nào chưa chốt, nó phải hỏi lại bạn.</p>
+<p>Mang một việc hay lặp. Mình cùng bạn viết lời dặn cho AI, chạy thử trên mẫu cũ của bạn, sửa chỗ nó làm sai, rồi bấm giờ lại.</p>
+<div class="nh-row"><a class="nh-btn nh-btn--hoa" href="https://zalo.me/0906300191" target="_blank" rel="noopener">Hỏi lịch qua Zalo <span aria-hidden="true">→</span></a><a class="nh-btn nh-btn--paper" href="#vi-du">Xem một ví dụ</a></div></div>
+<div class="br-mo-hinh"><div class="br-lich" aria-hidden="true"><span><i>Thứ Hai</i><b>4</b><small>Làm báo giá</small></span><span><i>Thứ Hai</i><b>11</b><small>Làm báo giá</small></span><span><i>Thứ Hai</i><b>18</b><small>Làm báo giá</small></span><span><i>Thứ Hai</i><b>25</b><small>Làm báo giá</small></span></div>
+<img src="assets/sam/c-t3.webp" width="710" height="1063" alt="Sam, robot bọc len không mặt, ngồi ghế gỗ ghi vào sổ." fetchpriority="high"><small class="br-mo-ghi">Sam là nhân vật do AI tạo.</small></div></div></section>
 
 <section class="nh-w nh-sec" id="vi-du"><div class="br-head"><h2 class="nh-h2">AI viết rất trơn. Có một lời hẹn chưa ai hứa.</h2></div>
 <div class="br-two"><div class="br-c"><h3>Ghi chú cuộc họp</h3><p class="br-q">“Lan gửi báo giá. Thứ Sáu cả nhóm họp lại.”</p></div>
