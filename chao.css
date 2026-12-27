@@ -9,7 +9,7 @@
 .chao .nguoi img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:35% 20%;flex:none}
 .chao h2{margin:30px 0 14px;font-weight:500;font-size:clamp(34px,10vw,41px);line-height:1.14;letter-spacing:-.035em;color:#fff;text-wrap:balance}
 .chao h2 span,.chao h2 em{display:block}.chao h2 em{font-style:normal;color:#9CEC5B}
-.chao .giai{margin-bottom:28px;font-size:17px}
+.chao .giai{margin-bottom:28px;font-size:16px}
 .chao .nut{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;border-radius:99px;background:#9CEC5B;color:#2B2622;font-weight:500;font-size:17px;text-decoration:none}
 .chao .phu{display:block;width:100%;min-height:44px;margin-top:6px;border:0;background:none;color:#fff;font:400 15px Lexend,sans-serif;cursor:pointer}
 .chao .anh{font-size:11px;opacity:.8;margin-top:6px;text-align:center}
