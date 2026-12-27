@@ -4,7 +4,7 @@
   if(new URLSearchParams(location.search).get('tu')!=='the'||!window.HTMLDialogElement) return;
   var d=document.createElement('dialog');
   d.className='chao'; d.setAttribute('aria-labelledby','chao-t');
-  d.innerHTML='<button class="x" type="button" data-dong aria-label="Đóng">×</button><div class="than">'+
+  d.innerHTML='<img class="sam" src="assets/chao-sam.webp" width="635" height="900" alt="Sam, trợ lý AI, ôm cuốn sổ và đưa tay mời về một chiếc ghế trống"><div class="than">'+
     '<div class="nguoi"><img src="assets/lch-tokyo-2022.jpg" alt=""><p>Hoàng nè,<br>mình vừa gặp nhau đó.</p></div>'+
     '<h2 id="chao-t"><span>AI giữ phần tri.</span> <em>Ai giữ phần thức?</em></h2><p class="giai">Tri là biết, máy biết giùm được.<br>Thức là tỉnh, không ai tỉnh giùm mình.</p>'+
     '<a class="nut" href="https://zalo.me/0906300191" target="_blank" rel="noopener">Kể Hoàng nghe phần anh chị giữ</a>'+
