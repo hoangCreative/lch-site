@@ -53,7 +53,7 @@ main h1 em, main h1 .glow{ font-style:normal; color:var(--hoa); }
 /* Thẻ, ảnh: bo 20px như nh-card, nh-img */
 main :is(.card,.c-price-card,.c-fact,.blk,.week,.seats,.map,.case-sec,.os-board) { border-radius:20px; }
 main .fig-frame, main figure img, main .ba img{ border-radius:20px; }
-main .face{ background:transparent; }
+main .face:not(.face-cinema){ background:transparent; }  /* mặt Diễn viên chữ trắng, phải giữ nền Sea */
 
 /* Sam dẫn đường ở khối cầu dẫn cuối trang */
 .nh-guide{ display:block; height:180px; width:auto; margin:0 auto -8px; }
